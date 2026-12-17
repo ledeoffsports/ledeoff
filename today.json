@@ -80,7 +80,11 @@
    "why": "Pro basketball. Cooper Flagg has scored 35 in each of his last two games and Dallas has won three straight, while Philadelphia has lost four in a row.",
    "watch": "Flagg against Tyrese Maxey is the matchup to follow.",
    "awayColor": "#00538C",
-   "homeColor": "#006BB6"
+   "homeColor": "#006BB6",
+   "injury": {
+    "text": "Kyrie Irving ruled out (knee).",
+    "at": "2026-12-17T15:43:14-05:00"
+   }
   },
   {
    "score": 68,
