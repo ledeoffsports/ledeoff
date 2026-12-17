@@ -2,63 +2,65 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ledeoff: today's best games</title>
-<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, with a bold game of the night, live countdowns to each start time in the viewer's time zone, score rings, games to skip, a daily visit streak and a countdown to the next morning's picks. Modern, bright sports-app design in deep green and yellow, like Apple Sports or a daily sports newsletter.">
+<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, with a bold game of the night, live countdowns to each start time in the viewer's time zone, score rings, games to skip, a daily visit streak and a countdown to the next morning's picks. Crisp black-and-white sports journalism design with serif headlines, thin rules and a green accent, like a premium sports news site.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f2f3ef;--card:#fff;--ink:#0b1a12;--soft:#5d6b63;--line:#e2e5df;--g:#006747;--gd:#004d35;--y:#fce300}
+:root{color-scheme:light;--bg:#fff;--card:#fff;--ink:#121212;--soft:#666;--line:#e3e3e3;--g:#006747;--y:#fce300}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.03em;margin:0}
-.w{max-width:1040px;margin:0 auto;padding:0 18px}
-nav{background:var(--g);color:#fff}
-nav .w{display:flex;align-items:center;gap:12px;height:56px}
-.logo{font:900 22px "Inter Tight",sans-serif;letter-spacing:-.04em}.logo i{color:var(--y);font-style:normal}
-.streak{margin-left:auto;font-size:13px;font-weight:600;background:#ffffff1f;padding:5px 11px;border-radius:99px;white-space:nowrap}
-button{font:600 14px Inter,sans-serif;border:0;border-radius:99px;padding:9px 16px;min-height:40px;cursor:pointer}
-button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.share{background:var(--y);color:var(--ink)}
-.hero{background:var(--g);color:#fff;padding:22px 0 30px}
-.date{font-size:14px;font-weight:600;color:var(--y)}
-h1{font-size:clamp(26px,4.4vw,38px);font-weight:800;line-height:1.12;margin-top:6px;max-width:24em}
-.feat{margin-top:22px;background:var(--gd);border-radius:24px;padding:clamp(20px,4vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
-.kick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;font-weight:600}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:#ffffff22;font-size:13px;font-weight:600;white-space:nowrap}
-.chip.live{background:#e5383b;color:#fff}.chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:p 1.4s infinite}
-.chip.soon{background:var(--y);color:var(--ink)}
+h1,h2,h4,.serif{font-family:Newsreader,Georgia,serif;letter-spacing:-.015em;margin:0}
+h3{margin:0}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}
+nav{background:#121212;color:#fff}
+nav .w{display:flex;align-items:center;gap:12px;height:54px}
+.logo{margin-right:auto;font:700 24px Newsreader,Georgia,serif;letter-spacing:-.02em}.logo i{color:var(--g);font-style:normal;color:#3fbf86}
+.streak{font-size:13px;font-weight:600;border:1px solid #ffffff40;padding:5px 11px;border-radius:99px;white-space:nowrap}
+button{font:600 14px Inter,sans-serif;border:0;border-radius:4px;padding:9px 16px;min-height:40px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.share{background:#fff;color:#121212}
+.next .share{background:#fff;color:#121212}
+.hero{padding:26px 0 0}
+.date{font:600 12px Inter,sans-serif;letter-spacing:.06em;color:var(--soft);padding-bottom:10px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(30px,5vw,46px);font-weight:700;line-height:1.08;margin-top:18px;max-width:22em}
+.feat{margin-top:24px;border-top:4px solid #121212;padding:22px 0 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:start;border-bottom:1px solid var(--line)}
+.kick{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:700 12px Inter,sans-serif;letter-spacing:.06em;color:var(--g)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:3px;background:#f0f0f0;color:#121212;font:600 12px Inter,sans-serif;letter-spacing:0;white-space:nowrap}
+.chip.live{background:#d62828;color:#fff}.chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:p 1.4s infinite}
+.chip.soon{background:#121212;color:#fff}
 @keyframes p{50%{opacity:.25}}
 @media(prefers-reduced-motion:reduce){.chip.live::before{animation:none}}
-.feat h2{font-size:clamp(36px,8vw,72px);font-weight:900;line-height:.98;margin:12px 0 10px}
-.feat .sub{font-size:15px;opacity:.8}
-.feat p{margin:12px 0 0;font-size:17px;max-width:34em;opacity:.95}
-.ring{width:clamp(92px,18vw,140px);aspect-ratio:1;position:relative}
+.feat h2{font-size:clamp(38px,7.5vw,72px);font-weight:700;line-height:1;margin:12px 0 12px}
+.feat .sub{font-size:14px;color:var(--soft);font-weight:500}
+.feat p{margin:14px 0 0;font:400 19px/1.55 Newsreader,Georgia,serif;max-width:34em}
+.ring{width:clamp(96px,16vw,130px);aspect-ratio:1;position:relative}
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.ring b{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(30px,6vw,46px) "Inter Tight",sans-serif;letter-spacing:-.04em}
-.ring small{position:absolute;bottom:18%;left:0;right:0;text-align:center;font-size:11px;font-weight:600;opacity:.75}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(32px,5vw,44px) Newsreader,Georgia,serif}
+.ring small{position:absolute;bottom:17%;left:0;right:0;text-align:center;font-size:10px;font-weight:600;letter-spacing:.05em;color:var(--soft)}
 @media(max-width:600px){.feat{grid-template-columns:1fr}.ring{justify-self:start;width:84px;order:-1}.ring small{display:none}}
-section{padding:34px 0 8px}
-h3.s{font-size:24px;font-weight:800;margin-bottom:14px;display:flex;align-items:baseline;gap:10px}
-h3.s span{font:500 14px Inter,sans-serif;color:var(--soft);letter-spacing:0}
-.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
-.strip a{flex:none;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-width:150px;color:inherit;text-decoration:none}
-.strip time{display:block;font:800 18px "Inter Tight",sans-serif}
+section{padding:34px 0 6px}
+h3.s{font:700 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding-bottom:10px;border-bottom:2px solid #121212;margin-bottom:16px;display:flex;align-items:baseline;gap:10px}
+h3.s span{font-weight:500;color:var(--soft);letter-spacing:0;text-transform:none}
+.strip{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;border:1px solid var(--line);border-radius:4px}
+.strip a{flex:none;scroll-snap-align:start;padding:12px 16px;min-width:150px;color:inherit;text-decoration:none;border-right:1px solid var(--line)}
+.strip a:last-child{border-right:0}
+.strip time{display:block;font:700 15px Inter,sans-serif}
 .strip span{font-size:14px;color:var(--soft)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px}
-.c{background:var(--card);border-radius:20px;padding:20px;border:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;scroll-margin-top:16px}
-.mini{width:54px;aspect-ratio:1;position:relative}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:28px}
+.c{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;scroll-margin-top:16px}
+.mini{width:50px;aspect-ratio:1;position:relative}
 .mini svg{width:100%;height:100%;transform:rotate(-90deg)}
-.mini b{position:absolute;inset:0;display:grid;place-items:center;font:800 18px "Inter Tight",sans-serif}
-.rank{font-size:12px;font-weight:600;color:var(--g)}
-.c h4{font:800 21px/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:2px 0 4px}
-.c .meta{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
-.c .meta .chip{background:#0067471a;color:var(--g)}.c .meta .chip.live{background:#e5383b;color:#fff}.c .meta .chip.soon{background:var(--y);color:var(--ink)}
-.c p{margin:10px 0 0;font-size:15px}.c .tip{color:var(--soft);font-size:14px;margin-top:6px}
-.skip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
-.skip div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
-.skip b{display:block;font-weight:600}.skip span{font-size:14px;color:var(--soft)}
-.next{margin:34px 0 0;background:var(--ink);color:#fff;border-radius:24px;padding:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-.next .big{font-size:clamp(30px,6vw,44px);font-weight:900;color:var(--y);font-variant-numeric:tabular-nums}
-.next p{margin:4px 0 0;opacity:.8;font-size:15px}
+.mini b{position:absolute;inset:0;display:grid;place-items:center;font:700 18px Newsreader,Georgia,serif}
+.rank{font:700 11px Inter,sans-serif;letter-spacing:.07em;color:var(--g);text-transform:uppercase}
+.c h4{font-size:24px;font-weight:700;line-height:1.12;margin:4px 0 6px}
+.c .meta{font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.c p{margin:10px 0 0;font:400 17px/1.5 Newsreader,Georgia,serif}.c .tip{color:var(--soft);font:14px/1.5 Inter,sans-serif;margin-top:6px}
+.skip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));column-gap:28px}
+.skip div{padding:12px 0;border-bottom:1px solid var(--line)}
+.skip b{display:block;font:700 19px Newsreader,Georgia,serif}.skip span{font-size:14px;color:var(--soft)}
+.next{margin:40px 0 0;background:#121212;color:#fff;border-radius:4px;padding:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.next .big{font:700 clamp(32px,6vw,46px) Newsreader,Georgia,serif;font-variant-numeric:tabular-nums}
+.next p{margin:4px 0 0;opacity:.75;font-size:15px}
 footer{padding:26px 0 44px;font-size:12px;color:var(--soft)}
 footer a{color:inherit}
 .how{font-size:14px;color:var(--soft);margin-top:18px;max-width:46em}
@@ -101,9 +103,9 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   $('date').textContent=d.dateLabel;$('head').textContent=d.headline;$('zone').textContent='Times in '+zone;
   $('upd').textContent='Updated '+new Date(d.updated).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+'.';
   const paint=()=>{
-    $('feat').innerHTML=`<div><div class="kick"><span>Game of the night</span><span id="fs">${status(t)}</span></div><h2>${e(t.away)} at ${e(t.home)}</h2><div class="sub">${e(when(t))} ${e(zone)} · ${e(t.tv)}${rec(t)?' · '+rec(t):''}</div><p>${e(t.why)}</p></div><div class="ring">${ring(t.score,44,10,'#fce300','#ffffff26')}<b>${e(t.score)}</b><small>Ledeoff score</small></div>`;
+    $('feat').innerHTML=`<div><div class="kick"><span>Game of the night</span><span id="fs">${status(t)}</span></div><h2>${e(t.away)} at ${e(t.home)}</h2><div class="sub">${e(when(t))} ${e(zone)} · ${e(t.tv)}${rec(t)?' · '+rec(t):''}</div><p>${e(t.why)}</p></div><div class="ring">${ring(t.score,44,8,'#006747','#ececec')}<b>${e(t.score)}</b></div>`;
     $('strip').innerHTML=g.slice().sort((a,b)=>at(a.time)-at(b.time)).map(x=>`<a href="#g${g.indexOf(x)+1}"><time>${e(when(x))}</time><span>${e(x.away)} at ${e(x.home)}</span></a>`).join('');
-    $('cards').innerHTML=g.map((x,i)=>`<article class="c" id="g${i+1}"><div class="mini">${ring(x.score,22,6,i<3?'#006747':'#8fa89a','#e2e5df')}<b>${e(x.score)}</b></div><div><div class="rank">No. ${i+1} · ${e(x.league)}</div><h4>${e(x.away)} at ${e(x.home)}</h4><div class="meta">${status(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${rec(x)?`<div class="tip">${rec(x)}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</div></article>`).join('');
+    $('cards').innerHTML=g.map((x,i)=>`<article class="c" id="g${i+1}"><div class="mini">${ring(x.score,22,5,i<3?'#121212':'#9a9a9a','#ececec')}<b>${e(x.score)}</b></div><div><div class="rank">No. ${i+1} · ${e(x.league)}</div><h4>${e(x.away)} at ${e(x.home)}</h4><div class="meta">${status(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${rec(x)?`<div class="tip">${rec(x)}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</div></article>`).join('');
   };
   paint();setInterval(paint,6e4);
   $('skip').innerHTML=(d.skip||[]).map(x=>`<div><b>${e(x.game)}</b><span>${e(x.reason)}</span></div>`).join('');
