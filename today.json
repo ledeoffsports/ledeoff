@@ -1,180 +1,188 @@
 {
- "date": "2026-12-16",
- "dateLabel": "Wednesday, December 16",
- "updated": "2026-12-16T19:30:00-05:00",
- "headline": "Lakers at Wolves is the game of the night, with Heat at Grizzlies a strong undercard",
- "summary": "A heavy NBA night with 13 games. Two top-five Western teams meet late on ESPN, the Spurs bring the league's best record to Toronto, and Heat at Grizzlies is the sleeper.",
+ "date": "2026-12-17",
+ "dateLabel": "Thursday, December 17",
+ "etOffset": "-05:00",
+ "updated": "2026-12-17T08:31:27-05:00",
+ "headline": "A light Thursday led by the women's college volleyball Final Four, plus 49ers at Chargers in the NFL",
+ "summary": "The best viewing tonight is women's college volleyball: the NCAA national semifinals, starting with a rematch of the 2024 title match. In pro football, Thursday Night Football has the 12-1 49ers, but they are 12.5-point favorites. NBA basketball is thin with three games, led by Mavericks at 76ers on NBA TV.",
  "games": [
   {
-   "score": 92,
-   "league": "NBA",
-   "away": "Lakers",
-   "awayRec": "19-6",
-   "home": "Timberwolves",
-   "homeRec": "20-7",
-   "time": "21:30",
+   "score": 84,
+   "league": "Women's college volleyball",
+   "away": "Louisville",
+   "awayRec": "32-4",
+   "home": "Penn State",
+   "homeRec": "27-6",
+   "time": "18:30",
    "tv": "ESPN",
    "tags": [
-    "Top teams",
-    "Close spread",
-    "Star power"
+    "Final Four",
+    "Title rematch",
+    "Top seeds"
    ],
-   "why": "Two of the West's best records, and the line is tight (Wolves by about 3). Luka Doncic leads LA into Minneapolis.",
-   "watch": "Late tip, so catch the 4th quarter if you are up.",
-   "awayColor": "#552583",
-   "homeColor": "#236192"
+   "why": "Women's college volleyball: an NCAA national semifinal in San Antonio and a rematch of the 2024 title match, which Penn State won. Penn State knocked out top overall seed Nebraska and is chasing a ninth national title.",
+   "watch": "Kennedy Martin for Penn State against Louisville's Chloe Chicoine and Kalyssa Blackshear.",
+   "awayColor": "#AD0000",
+   "homeColor": "#041E42",
+   "neutral": true
   },
   {
-   "score": 81,
-   "league": "NBA",
-   "away": "Heat",
-   "awayRec": "17-8",
-   "home": "Grizzlies",
-   "homeRec": "18-9",
-   "time": "20:00",
-   "tv": "Local",
+   "score": 80,
+   "league": "Women's college volleyball",
+   "away": "Pitt",
+   "awayRec": "33-1",
+   "home": "Wisconsin",
+   "homeRec": "26-8",
+   "time": "21:00",
+   "tv": "ESPN",
    "tags": [
-    "Top teams",
-    "Sleeper"
-   ],
-   "why": "Quietly the best matchup by record after the late game. Two teams on a .680 pace that rarely meet.",
-   "watch": "Best of the 8:00 window.",
-   "awayColor": "#98002E",
-   "homeColor": "#5D76A9"
-  },
-  {
-   "score": 78,
-   "league": "NBA",
-   "away": "Spurs",
-   "awayRec": "21-5",
-   "home": "Raptors",
-   "homeRec": "",
-   "time": "19:30",
-   "tv": "Local",
-   "tags": [
-    "Best record",
+    "Final Four",
     "Star power"
    ],
-   "why": "San Antonio has the league's best record and is going for a sixth straight win. Wembanyama is questionable (glute) after his 39-point night in Cleveland.",
-   "watch": "Check before tip: if Wemby sits, this drops a tier.",
-   "awayColor": "#3a3a3a",
-   "homeColor": "#CE1141"
+   "why": "The second women's college volleyball semifinal. Pitt has reached six straight semifinals without making a title match, and two-time national player of the year Olivia Babcock is in her final season.",
+   "watch": "Start time slides if the first semifinal runs long.",
+   "awayColor": "#003594",
+   "homeColor": "#C5050C",
+   "neutral": true
+  },
+  {
+   "score": 72,
+   "league": "NFL",
+   "away": "49ers",
+   "awayRec": "12-1",
+   "home": "Chargers",
+   "homeRec": "2-11",
+   "time": "20:15",
+   "tv": "Prime Video",
+   "tags": [
+    "Prime time",
+    "Top team",
+    "Big favorite"
+   ],
+   "why": "Pro football on Thursday night. The 49ers rank first in offensive efficiency and are chasing the NFC's top seed, but the Chargers are 2-11 and San Francisco is favored by 12.5, so it may be decided early.",
+   "watch": "Watch the first half; switch to volleyball if the 49ers pull away.",
+   "awayColor": "#AA0000",
+   "homeColor": "#0080C6"
   },
   {
    "score": 70,
    "league": "NBA",
-   "away": "Cavaliers",
-   "awayRec": "",
-   "home": "Magic",
-   "homeRec": "",
+   "away": "Mavericks",
+   "awayRec": "15-10",
+   "home": "76ers",
+   "homeRec": "18-9",
    "time": "19:00",
-   "tv": "Local TV / DAZN",
+   "tv": "NBA TV",
    "tags": [
-    "Revenge game",
-    "Back-to-back"
+    "Rising star",
+    "Streaks"
    ],
-   "why": "Cleveland lost to the Spurs last night and plays again tonight. Orlando beat the Cavs on Dec. 6, but Banchero and Franz Wagner are both out. Magic favored by about 4.",
-   "watch": "Donovan Mitchell just moved into 9th on the Cavs' all-time scoring list.",
-   "awayColor": "#860038",
-   "homeColor": "#0077C0"
+   "why": "Pro basketball. Cooper Flagg has scored 35 in each of his last two games and Dallas has won three straight, while Philadelphia has lost four in a row.",
+   "watch": "Flagg against Tyrese Maxey is the matchup to follow.",
+   "awayColor": "#00538C",
+   "homeColor": "#006BB6"
   },
   {
-   "score": 66,
-   "league": "College hoops",
-   "away": "Memphis",
+   "score": 68,
+   "league": "NHL",
+   "away": "Stars",
    "awayRec": "",
-   "home": "Texas",
+   "home": "Oilers",
    "homeRec": "",
-   "time": "21:00",
-   "tv": "ESPN2",
+   "time": "20:00",
+   "tv": "Local TV",
    "tags": [
-    "Ranked team",
-    "Tempo clash"
+    "Playoff rematch",
+    "Star power"
    ],
-   "why": "The best college game on a quiet night. Memphis wants to run; Texas is a big favorite (about 15) at home.",
-   "watch": "Likely lopsided; watch the first half to see if Memphis can push the pace.",
-   "awayColor": "#003087",
-   "homeColor": "#BF5700"
+   "why": "Pro hockey. These teams met in the Western Conference final in two of the last three seasons, and McDavid and Draisaitl face Rantanen and Robertson.",
+   "watch": "Jake Oettinger has six shutouts this season.",
+   "awayColor": "#006847",
+   "homeColor": "#041E42"
   },
   {
    "score": 62,
    "league": "NHL",
-   "away": "Rangers",
+   "away": "Maple Leafs",
    "awayRec": "",
-   "home": "Flyers",
+   "home": "Devils",
    "homeRec": "",
    "time": "19:30",
-   "tv": "TNT / truTV / HBO Max",
+   "tv": "ESPN+ / Hulu",
    "tags": [
-    "Rivalry",
-    "National TV"
+    "High scoring",
+    "Star power"
    ],
-   "why": "Old Metropolitan rivals on national TV. The best hockey option of a four-game night.",
-   "watch": "",
-   "awayColor": "#0038A8",
-   "homeColor": "#F74902"
+   "why": "Pro hockey. New Jersey scores over four goals a game and is 14-4 at home, while Toronto has dropped four of its last five.",
+   "watch": "Jack Hughes leads the Devils with 48 points.",
+   "awayColor": "#00205B",
+   "homeColor": "#CE1126"
   },
   {
-   "score": 58,
+   "score": 56,
    "league": "NBA",
-   "away": "Mavericks",
-   "awayRec": "14-10",
-   "home": "Nets",
-   "homeRec": "",
-   "time": "19:30",
-   "tv": "Local",
+   "away": "Hawks",
+   "awayRec": "15-10",
+   "home": "Nuggets",
+   "homeRec": "14-10",
+   "time": "21:00",
+   "tv": "Local TV",
    "tags": [
-    "Rising star"
+    "Rookie",
+    "Short-handed"
    ],
-   "why": "Cooper Flagg is on a run: 35 points and 11 assists against Milwaukee on Monday.",
-   "watch": "Watch Flagg's minutes, not the score.",
-   "awayColor": "#00538C",
-   "homeColor": "#111111"
+   "why": "Pro basketball. Atlanta is without Jalen Johnson and CJ McCollum, and rookie Kingston Flemings just set the NBA record for assists by a teenager with 17.",
+   "watch": "Check Jokic's status before tip after his ejection at Portland.",
+   "awayColor": "#C8102E",
+   "homeColor": "#0E2240"
   }
  ],
  "skip": [
   {
-   "game": "Warriors at Pacers",
-   "reason": "Steph Curry ruled out (elbow)."
+   "game": "Grambling State at Duke",
+   "reason": "Big home favorite against a SWAC opponent; likely lopsided."
   },
   {
-   "game": "Bucks at Rockets",
-   "reason": "Milwaukee is 5-22; Houston should roll."
+   "game": "Jackson State at Oklahoma",
+   "reason": "Same story: a guarantee game that should be over early."
   },
   {
-   "game": "Kings at Thunder",
-   "reason": "Sacramento is 3-21."
-  },
-  {
-   "game": "Wizards at Celtics",
-   "reason": "Boston won Monday's meeting 134-103."
+   "game": "Bethune-Cookman at Iowa",
+   "reason": "Another mismatch on a thin college hoops night."
   }
  ],
  "sources": [
   {
-   "title": "The Big Lead: NBA TV schedule, Dec. 16",
-   "url": "https://www.thebiglead.com/nba-games-on-today-tv-schedule-for-wednesday-december-16/"
+   "title": "Awful Announcing: TV picks for Dec. 17",
+   "url": "https://awfulannouncing.com/viewing-picks/december-17-2026-watch-niners-chargers.html"
   },
   {
-   "title": "Cavs.com: Cavs at Magic preview",
-   "url": "https://www.nba.com/cavaliers/news/preview-cleorl-261216"
+   "title": "SI: 49ers vs. Chargers odds and injuries",
+   "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
   },
   {
-   "title": "Ball Exclusives: NBA standings in mid-December",
-   "url": "https://ballexclusives.com/nba-standings-mid-december/"
+   "title": "Volleyball Directory: NCAA semifinal preview",
+   "url": "https://volleyballdirectory.com/guides/ncaa-volleyball-semifinals-2026-preview/"
   },
   {
-   "title": "Sportsbrackets: college basketball on TV today",
-   "url": "https://sportsbrackets.net/2026/12/16/college-basketball-on-tv-today/"
+   "title": "ESPN: Volleyball semifinal storylines",
+   "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026"
   },
   {
-   "title": "GSM Global: NHL Dec. 16 schedule",
-   "url": "https://gsmglobalnews.com/article/d20261216-bfre8.html"
+   "title": "Sports Mole: Mavericks at 76ers preview",
+   "url": "https://www.sportsmole.co.uk/basketball/philadelphia-76ers/preview/dallas-mavericks-vs-philadelphia-76ers-player-props-injury-report-and-prediction--nba_611349.html"
   },
   {
-   "title": "NBC Sports: Curry ruled out",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/stephen-curry-elbow-ruled-out-wednesday"
+   "title": "Last Word on Sports: Stars at Oilers",
+   "url": "https://lastwordonsports.com/hockey/2026/12/17/nhl-predictions-dal-edm-thu/"
+  },
+  {
+   "title": "Bang the Book: Maple Leafs at Devils",
+   "url": "https://bangthebook.com/toronto-maple-leafs-vs-new-jersey-devils-prediction-2026-12-17/"
+  },
+  {
+   "title": "Athlon: Hawks at Nuggets injury report",
+   "url": "https://athlonsports.com/nba/denver-nuggets/atlanta-hawks-vs-denver-nuggets-injury-report-december-17-2026"
   }
- ],
- "etOffset": "-05:00"
+ ]
 }
