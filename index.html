@@ -2,64 +2,58 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ledeoff: today's best games</title>
-<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, using records, point spreads, star power and storylines, with a featured game of the night, a simple tonight schedule in the viewer's time zone, and games to skip. Clean, minimal design with large type and deep green accents, like a product launch page or a TV guide for sports.">
+<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, using records, point spreads, star power and storylines, with a lead game of the night, a simple evening schedule in the viewer's time zone, and games to skip. Quiet editorial design on warm paper with serif type and muted green, like a golf magazine or a literary sports journal.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&family=Inter:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:light-dark(#fff,#000);--alt:light-dark(#f5f5f7,#111);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#2c2c2e);--green:#006747;--acc:light-dark(#006747,#3fbf86)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+:root{color-scheme:light;--paper:#f4f0e6;--band:#ebe5d6;--ink:#262622;--soft:#6d6a5f;--rule:#cfc7b4;--green:#33503d}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;letter-spacing:-.025em;margin:0}
-.w{max-width:980px;margin:0 auto;padding:0 22px}
-nav{border-bottom:1px solid var(--line)}
-nav .w{display:flex;justify-content:space-between;align-items:center;height:48px;font-size:14px}
-nav b{font-size:17px;font-weight:600;letter-spacing:-.02em}
-nav span{color:var(--soft)}
-.intro{text-align:center;padding:64px 0 48px}
-.eyebrow{color:var(--acc);font-weight:600;font-size:17px;margin-bottom:10px}
-h1{font-size:clamp(34px,6.5vw,60px);font-weight:700;line-height:1.06;max-width:16em;margin:0 auto}
-.intro p{color:var(--soft);font-size:clamp(17px,2.2vw,21px);max-width:34em;margin:18px auto 0}
-.hero{background:var(--green);color:#fff;border-radius:28px;padding:clamp(32px,6vw,64px) clamp(22px,5vw,56px);text-align:center}
-.hero .eyebrow{color:#fce300}
-.hero h2{font-size:clamp(34px,7vw,64px);font-weight:700;line-height:1.05}
-.hero .rec{font-size:17px;opacity:.75;margin-top:8px}
-.hero .when{font-size:21px;font-weight:600;margin-top:22px}
-.hero p{font-size:19px;max-width:30em;margin:14px auto 0;opacity:.92}
-section{padding:72px 0}
-section.alt{background:var(--alt)}
-h2.s{font-size:clamp(28px,4.5vw,40px);font-weight:700;margin-bottom:28px}
-.sched{border-top:1px solid var(--line)}
-.sched div{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
-.sched time{font-weight:600;font-variant-numeric:tabular-nums}
-.sched b{font-weight:600}
-.sched span{color:var(--soft);font-size:15px;text-align:right}
-@media(max-width:560px){.sched div{grid-template-columns:5.5em minmax(0,1fr)}.sched span{grid-column:2;text-align:left;margin-top:-10px}}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px}
-.g{background:var(--bg);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:6px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
-.rk{font-size:15px;font-weight:600;color:var(--acc)}
-.sc{font-size:13px;font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums}
-.g h3{font-size:24px;font-weight:700;line-height:1.15}
-.g .rec{font-size:15px;color:var(--soft)}
-.g .meta{font-size:15px;font-weight:500;margin-top:6px}
-.g p{margin:8px 0 0;color:var(--soft);font-size:16px}
-.skip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
-.skip b{display:block;font-size:19px;font-weight:600;margin-bottom:4px}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,.mast b,.num,.skip b{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;margin:0}
+.w{max-width:880px;margin:0 auto;padding:0 24px}
+.lbl{font:500 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.08em;color:var(--green)}
+.mast{text-align:center;padding:36px 24px 18px;border-bottom:1px solid var(--rule)}
+.mast b{display:block;font-size:34px;font-weight:600;letter-spacing:.02em}
+.mast span{font-size:15px;color:var(--soft);font-style:italic}
+.intro{text-align:center;padding:64px 24px 56px}
+h1{font-size:clamp(34px,5.6vw,54px);line-height:1.1;max-width:15em;margin:14px auto 0}
+.intro p{color:var(--soft);font-size:19px;max-width:32em;margin:22px auto 0}
+.lead{background:var(--band);padding:64px 0;text-align:center}
+.lead h2{font-size:clamp(38px,7vw,68px);line-height:1.02;margin-top:16px}
+.lead .rec{font-size:16px;color:var(--soft);margin-top:10px;font-style:italic}
+.lead .when{font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;margin-top:26px;color:var(--green)}
+.lead p{max-width:30em;margin:16px auto 0}
+.orn{display:block;width:40px;height:1px;background:var(--rule);margin:28px auto 0}
+section{padding:68px 0}
+h2.s{font-size:clamp(30px,4.5vw,40px);margin:10px 0 26px}
+.sched div{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule)}
+.sched div:last-child{border-bottom:1px solid var(--rule)}
+.sched time{font:500 14px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--green)}
+.sched i{color:var(--soft);font-size:15px;text-align:right}
+@media(max-width:560px){.sched div{grid-template-columns:5.5em minmax(0,1fr)}.sched i{grid-column:2;text-align:left;margin-top:-10px}}
+.list article{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:16px;padding:30px 0;border-top:1px solid var(--rule)}
+.list article:last-child{border-bottom:1px solid var(--rule)}
+.num{font-size:44px;line-height:1;color:var(--green)}
+.list h3{font-size:30px;line-height:1.12}
+.list .meta{font:500 13px/1.5 Inter,system-ui,sans-serif;letter-spacing:.03em;color:var(--soft);margin:8px 0 10px}
+.list p{margin:0}.list .r{color:var(--soft);font-size:16px;margin-bottom:6px}.list .tip{margin-top:8px;color:var(--soft);font-style:italic;font-size:17px}
+.band{background:var(--band)}
+.skip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px}
+.skip b{display:block;font-size:24px;font-weight:600;line-height:1.2;margin-bottom:4px}
 .skip span{color:var(--soft);font-size:16px}
-.how{color:var(--soft);font-size:15px;max-width:40em}
-footer{border-top:1px solid var(--line);padding:22px 0 48px;font-size:12px;color:var(--soft)}
+.how{max-width:36em;color:var(--soft);font-size:16px;font-style:italic}
+footer{border-top:1px solid var(--rule);padding:24px 0 52px;font-size:13px;color:var(--soft)}
 footer a{color:inherit}
-.err{padding:80px 22px;text-align:center;color:var(--soft)}
+.err{padding:80px 24px;text-align:center;color:var(--soft)}
 </style></head><body>
-<nav><div class="w"><b>Ledeoff</b><span id="date"></span></div></nav>
+<header class="mast"><b>Ledeoff</b><span id="date">Today's best games</span></header>
 <main id="main">
-<div class="w intro"><div class="eyebrow">Today's best games</div><h1 id="head">Loading today's slate…</h1><p id="sum"></p></div>
-<div class="w"><div class="hero" id="hero"></div></div>
-<section><div class="w"><h2 class="s">Tonight.</h2><div class="sched" id="sched"></div></div></section>
-<section class="alt"><div class="w"><h2 class="s">Ranked by how worth watching.</h2><div class="cards" id="cards"></div></div></section>
-<section><div class="w"><h2 class="s">Safe to skip.</h2><div class="skip" id="skip"></div></div></section>
-<section class="alt"><div class="w how">Every game gets a score out of 100 from team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team gets favored. Times are shown in your time zone. <span id="upd"></span></div></section>
+<div class="intro"><div class="lbl">Today's best games</div><h1 id="head">Loading today's slate…</h1><p id="sum"></p></div>
+<div class="lead"><div class="w" id="hero"></div></div>
+<section><div class="w"><div class="lbl">The evening</div><h2 class="s">Tonight's schedule</h2><div class="sched" id="sched"></div></div></section>
+<section style="padding-top:0"><div class="w"><div class="lbl">In order</div><h2 class="s">Worth your time</h2><div class="list" id="cards"></div></div></section>
+<section class="band"><div class="w"><div class="lbl">Pass</div><h2 class="s">Safe to skip</h2><div class="skip" id="skip"></div></div></section>
+<section><div class="w how">Every game is weighed on team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team is favored. Times are shown in your time zone. <span id="upd"></span></div></section>
 </main>
 <footer><div class="w" id="src"></div></footer>
 <script>
@@ -71,13 +65,13 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const tf=new Intl.DateTimeFormat([], {hour:'numeric',minute:'2-digit'});
   const zone=(new Intl.DateTimeFormat([], {timeZoneName:'short'}).formatToParts(new Date()).find(p=>p.type==='timeZoneName')||{}).value||'';
   const when=x=>tf.format(at(x.time));
-  const rec=x=>x.awayRec&&x.homeRec?`${e(x.away)} ${e(x.awayRec)} · ${e(x.home)} ${e(x.homeRec)}`:x.awayRec?`${e(x.away)} ${e(x.awayRec)}`:x.homeRec?`${e(x.home)} ${e(x.homeRec)}`:'';
+  const rec=x=>x.awayRec&&x.homeRec?`${e(x.away)} ${e(x.awayRec)}, ${e(x.home)} ${e(x.homeRec)}`:x.awayRec?`${e(x.away)} ${e(x.awayRec)}`:x.homeRec?`${e(x.home)} ${e(x.homeRec)}`:'';
   $('date').textContent=d.dateLabel;$('head').textContent=d.headline;$('sum').textContent=d.summary;
-  $('upd').textContent='Updated '+new Date(d.updated).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+'.';
+  $('upd').textContent='Updated '+new Date(d.updated).toLocaleString([], {weekday:'long',hour:'numeric',minute:'2-digit'})+'.';
   const g=d.games.slice().sort((a,b)=>b.score-a.score),t=g[0];
-  $('hero').innerHTML=`<div class="eyebrow">Game of the night</div><h2>${e(t.away)} at ${e(t.home)}</h2>${rec(t)?`<div class="rec">${rec(t)}</div>`:''}<div class="when">${e(when(t))} ${e(zone)} on ${e(t.tv)}</div><p>${e(t.why)}</p>`;
-  $('sched').innerHTML=g.slice().sort((a,b)=>at(a.time)-at(b.time)).map(x=>`<div><time>${e(when(x))}</time><b>${e(x.away)} at ${e(x.home)}</b><span>${e(x.tv)}</span></div>`).join('');
-  $('cards').innerHTML=g.map((x,i)=>`<article class="g"><div class="top"><span class="rk">No. ${i+1} · ${e(x.league)}</span><span class="sc">${e(x.score)}/100</span></div><h3>${e(x.away)} at ${e(x.home)}</h3>${rec(x)?`<div class="rec">${rec(x)}</div>`:''}<div class="meta">${e(when(x))} ${e(zone)} · ${e(x.tv)}</div><p>${e(x.why)}</p>${x.watch?`<p>${e(x.watch)}</p>`:''}</article>`).join('');
+  $('hero').innerHTML=`<div class="lbl">Game of the night</div><h2>${e(t.away)} at ${e(t.home)}</h2>${rec(t)?`<div class="rec">${rec(t)}</div>`:''}<div class="when">${e(when(t))} ${e(zone)} · ${e(t.tv)}</div><p>${e(t.why)}</p><i class="orn"></i>`;
+  $('sched').innerHTML=g.slice().sort((a,b)=>at(a.time)-at(b.time)).map(x=>`<div><time>${e(when(x))}</time><span>${e(x.away)} at ${e(x.home)}</span><i>${e(x.tv)}</i></div>`).join('');
+  $('cards').innerHTML=g.map((x,i)=>`<article><div class="num">${i+1}</div><div><h3>${e(x.away)} at ${e(x.home)}</h3><div class="meta">${e(x.league)} · ${e(when(x))} ${e(zone)} · ${e(x.tv)} · ${e(x.score)} of 100</div>${rec(x)?`<p class="r">${rec(x)}</p>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</div></article>`).join('');
   $('skip').innerHTML=(d.skip||[]).map(x=>`<div><b>${e(x.game)}</b><span>${e(x.reason)}</span></div>`).join('');
   $('src').innerHTML='Sources: '+(d.sources||[]).map(s=>`<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.title)}</a>`).join(' · ');
 }).catch(()=>{$('main').innerHTML='<p class="err">Today\'s slate could not load. Try again in a minute.</p>'});
