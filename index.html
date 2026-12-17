@@ -2,78 +2,115 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ledeoff: today's best games</title>
-<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, using records, point spreads, star power and storylines, with a lead game of the night, a simple evening schedule in the viewer's time zone, and games to skip. Quiet editorial design on warm paper with serif type and muted green, like a golf magazine or a literary sports journal.">
+<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, with a bold game of the night, live countdowns to each start time in the viewer's time zone, score rings, games to skip, a daily visit streak and a countdown to the next morning's picks. Modern, bright sports-app design in deep green and yellow, like Apple Sports or a daily sports newsletter.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&family=Inter:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--paper:#f4f0e6;--band:#ebe5d6;--ink:#262622;--soft:#6d6a5f;--rule:#cfc7b4;--green:#33503d}
+:root{color-scheme:light;--bg:#f2f3ef;--card:#fff;--ink:#0b1a12;--soft:#5d6b63;--line:#e2e5df;--g:#006747;--gd:#004d35;--y:#fce300}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3,.mast b,.num,.skip b{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;margin:0}
-.w{max-width:880px;margin:0 auto;padding:0 24px}
-.lbl{font:500 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.08em;color:var(--green)}
-.mast{text-align:center;padding:36px 24px 18px;border-bottom:1px solid var(--rule)}
-.mast b{display:block;font-size:34px;font-weight:600;letter-spacing:.02em}
-.mast span{font-size:15px;color:var(--soft);font-style:italic}
-.intro{text-align:center;padding:64px 24px 56px}
-h1{font-size:clamp(34px,5.6vw,54px);line-height:1.1;max-width:15em;margin:14px auto 0}
-.intro p{color:var(--soft);font-size:19px;max-width:32em;margin:22px auto 0}
-.lead{background:var(--band);padding:64px 0;text-align:center}
-.lead h2{font-size:clamp(38px,7vw,68px);line-height:1.02;margin-top:16px}
-.lead .rec{font-size:16px;color:var(--soft);margin-top:10px;font-style:italic}
-.lead .when{font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;margin-top:26px;color:var(--green)}
-.lead p{max-width:30em;margin:16px auto 0}
-.orn{display:block;width:40px;height:1px;background:var(--rule);margin:28px auto 0}
-section{padding:68px 0}
-h2.s{font-size:clamp(30px,4.5vw,40px);margin:10px 0 26px}
-.sched div{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule)}
-.sched div:last-child{border-bottom:1px solid var(--rule)}
-.sched time{font:500 14px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--green)}
-.sched i{color:var(--soft);font-size:15px;text-align:right}
-@media(max-width:560px){.sched div{grid-template-columns:5.5em minmax(0,1fr)}.sched i{grid-column:2;text-align:left;margin-top:-10px}}
-.list article{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:16px;padding:30px 0;border-top:1px solid var(--rule)}
-.list article:last-child{border-bottom:1px solid var(--rule)}
-.num{font-size:44px;line-height:1;color:var(--green)}
-.list h3{font-size:30px;line-height:1.12}
-.list .meta{font:500 13px/1.5 Inter,system-ui,sans-serif;letter-spacing:.03em;color:var(--soft);margin:8px 0 10px}
-.list p{margin:0}.list .r{color:var(--soft);font-size:16px;margin-bottom:6px}.list .tip{margin-top:8px;color:var(--soft);font-style:italic;font-size:17px}
-.band{background:var(--band)}
-.skip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px}
-.skip b{display:block;font-size:24px;font-weight:600;line-height:1.2;margin-bottom:4px}
-.skip span{color:var(--soft);font-size:16px}
-.how{max-width:36em;color:var(--soft);font-size:16px;font-style:italic}
-footer{border-top:1px solid var(--rule);padding:24px 0 52px;font-size:13px;color:var(--soft)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+.w{max-width:1040px;margin:0 auto;padding:0 18px}
+nav{background:var(--g);color:#fff}
+nav .w{display:flex;align-items:center;gap:12px;height:56px}
+.logo{font:900 22px "Inter Tight",sans-serif;letter-spacing:-.04em}.logo i{color:var(--y);font-style:normal}
+.streak{margin-left:auto;font-size:13px;font-weight:600;background:#ffffff1f;padding:5px 11px;border-radius:99px;white-space:nowrap}
+button{font:600 14px Inter,sans-serif;border:0;border-radius:99px;padding:9px 16px;min-height:40px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.share{background:var(--y);color:var(--ink)}
+.hero{background:var(--g);color:#fff;padding:22px 0 30px}
+.date{font-size:14px;font-weight:600;color:var(--y)}
+h1{font-size:clamp(26px,4.4vw,38px);font-weight:800;line-height:1.12;margin-top:6px;max-width:24em}
+.feat{margin-top:22px;background:var(--gd);border-radius:24px;padding:clamp(20px,4vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.kick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;font-weight:600}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:#ffffff22;font-size:13px;font-weight:600;white-space:nowrap}
+.chip.live{background:#e5383b;color:#fff}.chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:p 1.4s infinite}
+.chip.soon{background:var(--y);color:var(--ink)}
+@keyframes p{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.chip.live::before{animation:none}}
+.feat h2{font-size:clamp(36px,8vw,72px);font-weight:900;line-height:.98;margin:12px 0 10px}
+.feat .sub{font-size:15px;opacity:.8}
+.feat p{margin:12px 0 0;font-size:17px;max-width:34em;opacity:.95}
+.ring{width:clamp(92px,18vw,140px);aspect-ratio:1;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(30px,6vw,46px) "Inter Tight",sans-serif;letter-spacing:-.04em}
+.ring small{position:absolute;bottom:18%;left:0;right:0;text-align:center;font-size:11px;font-weight:600;opacity:.75}
+@media(max-width:600px){.feat{grid-template-columns:1fr}.ring{justify-self:start;width:84px;order:-1}.ring small{display:none}}
+section{padding:34px 0 8px}
+h3.s{font-size:24px;font-weight:800;margin-bottom:14px;display:flex;align-items:baseline;gap:10px}
+h3.s span{font:500 14px Inter,sans-serif;color:var(--soft);letter-spacing:0}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip a{flex:none;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-width:150px;color:inherit;text-decoration:none}
+.strip time{display:block;font:800 18px "Inter Tight",sans-serif}
+.strip span{font-size:14px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px}
+.c{background:var(--card);border-radius:20px;padding:20px;border:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;scroll-margin-top:16px}
+.mini{width:54px;aspect-ratio:1;position:relative}
+.mini svg{width:100%;height:100%;transform:rotate(-90deg)}
+.mini b{position:absolute;inset:0;display:grid;place-items:center;font:800 18px "Inter Tight",sans-serif}
+.rank{font-size:12px;font-weight:600;color:var(--g)}
+.c h4{font:800 21px/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:2px 0 4px}
+.c .meta{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.c .meta .chip{background:#0067471a;color:var(--g)}.c .meta .chip.live{background:#e5383b;color:#fff}.c .meta .chip.soon{background:var(--y);color:var(--ink)}
+.c p{margin:10px 0 0;font-size:15px}.c .tip{color:var(--soft);font-size:14px;margin-top:6px}
+.skip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.skip div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.skip b{display:block;font-weight:600}.skip span{font-size:14px;color:var(--soft)}
+.next{margin:34px 0 0;background:var(--ink);color:#fff;border-radius:24px;padding:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.next .big{font-size:clamp(30px,6vw,44px);font-weight:900;color:var(--y);font-variant-numeric:tabular-nums}
+.next p{margin:4px 0 0;opacity:.8;font-size:15px}
+footer{padding:26px 0 44px;font-size:12px;color:var(--soft)}
 footer a{color:inherit}
-.err{padding:80px 24px;text-align:center;color:var(--soft)}
+.how{font-size:14px;color:var(--soft);margin-top:18px;max-width:46em}
+.err{padding:80px 18px;text-align:center;color:var(--soft)}
 </style></head><body>
-<header class="mast"><b>Ledeoff</b><span id="date">Today's best games</span></header>
-<main id="main">
-<div class="intro"><div class="lbl">Today's best games</div><h1 id="head">Loading today's slate…</h1><p id="sum"></p></div>
-<div class="lead"><div class="w" id="hero"></div></div>
-<section><div class="w"><div class="lbl">The evening</div><h2 class="s">Tonight's schedule</h2><div class="sched" id="sched"></div></div></section>
-<section style="padding-top:0"><div class="w"><div class="lbl">In order</div><h2 class="s">Worth your time</h2><div class="list" id="cards"></div></div></section>
-<section class="band"><div class="w"><div class="lbl">Pass</div><h2 class="s">Safe to skip</h2><div class="skip" id="skip"></div></div></section>
-<section><div class="w how">Every game is weighed on team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team is favored. Times are shown in your time zone. <span id="upd"></span></div></section>
+<nav><div class="w"><span class="logo">Ledeoff<i>.</i></span><span class="streak" id="streak" hidden></span><button class="share" id="share" type="button">Share</button></div></nav>
+<div class="hero"><div class="w"><div class="date" id="date">Today's best games</div><h1 id="head">Loading today's slate…</h1><div class="feat" id="feat"></div></div></div>
+<main id="main" class="w">
+<section><h3 class="s">Tonight <span id="zone"></span></h3><div class="strip" id="strip"></div></section>
+<section><h3 class="s">The rankings <span>scored out of 100</span></h3><div class="cards" id="cards"></div></section>
+<section><h3 class="s">Safe to skip</h3><div class="skip" id="skip"></div></section>
+<div class="next"><div><div style="font-weight:600">Tomorrow's picks drop in</div><div class="big" id="cd">--:--:--</div><p>New slate every morning at 9 ET. Come back for it.</p></div><button class="share" id="share2" type="button">Send to a friend</button></div>
+<p class="how">Every game is scored on team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team is favored. <span id="upd"></span></p>
 </main>
 <footer><div class="w" id="src"></div></footer>
 <script>
 {
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=i=>document.getElementById(i);
+const len={NBA:2.4,NHL:2.6,'College hoops':2.1,NFL:3.3,'College football':3.6,MLB:3.1};
+const ring=(v,r,w,col,bg)=>{const C=2*Math.PI*r;return `<svg viewBox="0 0 ${2*r+w} ${2*r+w}"><circle cx="${r+w/2}" cy="${r+w/2}" r="${r}" fill="none" stroke="${bg}" stroke-width="${w}"/><circle cx="${r+w/2}" cy="${r+w/2}" r="${r}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${C*v/100} ${C}"/></svg>`};
+try{const k='ledeoff-visits',today=new Date().toLocaleDateString('en-CA');let s=JSON.parse(localStorage.getItem(k)||'{}');
+  if(s.last!==today){const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.n=s.last===y?(s.n||0)+1:1;s.last=today;localStorage.setItem(k,JSON.stringify(s))}
+  if(s.n>1){$('streak').textContent=`Day ${s.n} streak`;$('streak').hidden=false}}catch(_){}
+const share=async b=>{const url=location.href.split('#')[0],t='Ledeoff: the best games to watch today';
+  try{if(navigator.share){await navigator.share({title:t,url});return}await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(_){b.textContent=url}};
+$('share').onclick=()=>share($('share'));$('share2').onclick=()=>share($('share2'));
 fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const off=d.etOffset||'-05:00',at=t=>new Date(`${d.date}T${t}:00${off}`);
   const tf=new Intl.DateTimeFormat([], {hour:'numeric',minute:'2-digit'});
   const zone=(new Intl.DateTimeFormat([], {timeZoneName:'short'}).formatToParts(new Date()).find(p=>p.type==='timeZoneName')||{}).value||'';
   const when=x=>tf.format(at(x.time));
-  const rec=x=>x.awayRec&&x.homeRec?`${e(x.away)} ${e(x.awayRec)}, ${e(x.home)} ${e(x.homeRec)}`:x.awayRec?`${e(x.away)} ${e(x.awayRec)}`:x.homeRec?`${e(x.home)} ${e(x.homeRec)}`:'';
-  $('date').textContent=d.dateLabel;$('head').textContent=d.headline;$('sum').textContent=d.summary;
-  $('upd').textContent='Updated '+new Date(d.updated).toLocaleString([], {weekday:'long',hour:'numeric',minute:'2-digit'})+'.';
+  const rec=x=>x.awayRec&&x.homeRec?`${e(x.away)} ${e(x.awayRec)} · ${e(x.home)} ${e(x.homeRec)}`:x.awayRec?`${e(x.away)} ${e(x.awayRec)}`:x.homeRec?`${e(x.home)} ${e(x.homeRec)}`:'';
+  const status=x=>{const s=at(x.time).getTime(),n=Date.now(),m=Math.round((s-n)/6e4);
+    if(n>=s+(len[x.league]||2.6)*36e5)return '<span class="chip">Likely over</span>';
+    if(n>=s)return '<span class="chip live">Live</span>';
+    if(m<=60)return `<span class="chip soon">Starts in ${m} min</span>`;
+    return m<1440?`<span class="chip">In ${Math.floor(m/60)}h ${m%60}m</span>`:''};
   const g=d.games.slice().sort((a,b)=>b.score-a.score),t=g[0];
-  $('hero').innerHTML=`<div class="lbl">Game of the night</div><h2>${e(t.away)} at ${e(t.home)}</h2>${rec(t)?`<div class="rec">${rec(t)}</div>`:''}<div class="when">${e(when(t))} ${e(zone)} · ${e(t.tv)}</div><p>${e(t.why)}</p><i class="orn"></i>`;
-  $('sched').innerHTML=g.slice().sort((a,b)=>at(a.time)-at(b.time)).map(x=>`<div><time>${e(when(x))}</time><span>${e(x.away)} at ${e(x.home)}</span><i>${e(x.tv)}</i></div>`).join('');
-  $('cards').innerHTML=g.map((x,i)=>`<article><div class="num">${i+1}</div><div><h3>${e(x.away)} at ${e(x.home)}</h3><div class="meta">${e(x.league)} · ${e(when(x))} ${e(zone)} · ${e(x.tv)} · ${e(x.score)} of 100</div>${rec(x)?`<p class="r">${rec(x)}</p>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</div></article>`).join('');
+  $('date').textContent=d.dateLabel;$('head').textContent=d.headline;$('zone').textContent='Times in '+zone;
+  $('upd').textContent='Updated '+new Date(d.updated).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+'.';
+  const paint=()=>{
+    $('feat').innerHTML=`<div><div class="kick"><span>Game of the night</span><span id="fs">${status(t)}</span></div><h2>${e(t.away)} at ${e(t.home)}</h2><div class="sub">${e(when(t))} ${e(zone)} · ${e(t.tv)}${rec(t)?' · '+rec(t):''}</div><p>${e(t.why)}</p></div><div class="ring">${ring(t.score,44,10,'#fce300','#ffffff26')}<b>${e(t.score)}</b><small>Ledeoff score</small></div>`;
+    $('strip').innerHTML=g.slice().sort((a,b)=>at(a.time)-at(b.time)).map(x=>`<a href="#g${g.indexOf(x)+1}"><time>${e(when(x))}</time><span>${e(x.away)} at ${e(x.home)}</span></a>`).join('');
+    $('cards').innerHTML=g.map((x,i)=>`<article class="c" id="g${i+1}"><div class="mini">${ring(x.score,22,6,i<3?'#006747':'#8fa89a','#e2e5df')}<b>${e(x.score)}</b></div><div><div class="rank">No. ${i+1} · ${e(x.league)}</div><h4>${e(x.away)} at ${e(x.home)}</h4><div class="meta">${status(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${rec(x)?`<div class="tip">${rec(x)}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</div></article>`).join('');
+  };
+  paint();setInterval(paint,6e4);
   $('skip').innerHTML=(d.skip||[]).map(x=>`<div><b>${e(x.game)}</b><span>${e(x.reason)}</span></div>`).join('');
   $('src').innerHTML='Sources: '+(d.sources||[]).map(s=>`<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.title)}</a>`).join(' · ');
+  const nx=()=>{let n=new Date(`${d.date}T09:00:00${off}`).getTime()+864e5;while(n<Date.now())n+=864e5;const s=Math.floor((n-Date.now())/1e3),p=v=>String(v).padStart(2,'0');
+    $('cd').textContent=`${p(Math.floor(s/3600))}:${p(Math.floor(s%3600/60))}:${p(s%60)}`};
+  nx();setInterval(nx,1e3);
 }).catch(()=>{$('main').innerHTML='<p class="err">Today\'s slate could not load. Try again in a minute.</p>'});
 }
 </script>
