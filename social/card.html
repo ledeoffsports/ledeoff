@@ -41,17 +41,17 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,sans-serif;bac
 {
 const $=i=>document.getElementById(i);
 const hex=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:null;
-const t12=t=>{let[h,m]=t.split(':').map(Number);const p=h>=12?'PM':'AM';h=h%12||12;return h+':'+String(m).padStart(2,'0')+' '+p};
+const sp=x=>({NBA:'NBA basketball',NFL:'NFL football',NHL:'NHL hockey',MLB:'MLB baseball',WNBA:'WNBA basketball',MLS:'MLS soccer','College hoops':'College basketball','College football':'College football'}[x.league]||x.league);const vs=x=>x.neutral?'vs.':'at';const t12=t=>{let[h,m]=t.split(':').map(Number);const p=h>=12?'PM':'AM';h=h%12||12;return h+':'+String(m).padStart(2,'0')+' '+p};
 fetch('../today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const g=d.games.slice().sort((a,b)=>b.score-a.score),t=g[0];
   $('top').style.setProperty('--a',hex(t.awayColor)||'#004d35');$('top').style.setProperty('--h',hex(t.homeColor)||'#006747');
   $('date').textContent=d.dateLabel;$('away').textContent=t.away;$('home').textContent=t.home;
-  $('sc').textContent=t.score+'/100';$('when').textContent=`${t12(t.time)} ET · ${t.tv}`;
+  $('sc').textContent=t.score+'/100';$('when').textContent=`${sp(t)} · ${t12(t.time)} ET · ${t.tv}`;document.querySelector('.at').textContent=t.neutral?'VS':'AT';
   for(const id of ['away','home']){const n=$(id);let f=150;while(n.scrollWidth>952&&f>60){f-=4;n.style.fontSize=f+'px'}}
   $('rows').innerHTML='';
   g.slice(1,4).forEach((x,i)=>{const r=document.createElement('div');r.className='row';
     r.innerHTML=`<div class="n">${i+2}</div><div><b></b><span></span></div><em></em>`;
-    r.querySelector('b').textContent=`${x.away} at ${x.home}`;r.querySelector('span').textContent=`${t12(x.time)} ET · ${x.tv}`;r.querySelector('em').textContent=x.score;
+    r.querySelector('b').textContent=`${x.away} ${vs(x)} ${x.home}`;r.querySelector('span').textContent=`${sp(x)} · ${t12(x.time)} ET · ${x.tv}`;r.querySelector('em').textContent=x.score;
     $('rows').appendChild(r)});
   document.body.dataset.ready='1';
 });

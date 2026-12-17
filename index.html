@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -54,7 +55,7 @@ button:hover{transform:translateY(-1px)}button:focus-visible{outline:3px solid v
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
 .ring circle.v{transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1)}
 .ring b{position:absolute;inset:0;display:grid;place-items:center;font:400 38px Anton,sans-serif}
-.alert{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:#e11d2a;color:#fff;font-weight:700;font-size:15px;line-height:1.35;padding:9px 14px;border-radius:12px;max-width:44em}.alert b{background:#fff;color:#e11d2a;border-radius:6px;padding:1px 7px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;flex:none}
+.alert[hidden]{display:none}.alert{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:#e11d2a;color:#fff;font-weight:700;font-size:15px;line-height:1.35;padding:9px 14px;border-radius:12px;max-width:44em}.alert b{background:#fff;color:#e11d2a;border-radius:6px;padding:1px 7px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;flex:none}
 .c .injl{color:#c1121f;font-weight:700;font-size:14px;margin-top:10px}
 .why{max-width:44em;margin:22px auto 0;text-align:center;font-size:18px;font-weight:500}
 @media(max-width:640px){.vs{grid-template-columns:1fr;gap:6px}.tm.r{text-align:left}.at{width:46px;font-size:20px}.bar{justify-content:flex-start}}
@@ -125,7 +126,7 @@ footer a{color:inherit}
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=i=>document.getElementById(i);
 const hex=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:null;
-const len={NBA:2.4,NHL:2.6,'College hoops':2.1,NFL:3.3,'College football':3.6,MLB:3.1};
+const sp=x=>({NBA:'NBA basketball',NFL:'NFL football',NHL:'NHL hockey',MLB:'MLB baseball',WNBA:'WNBA basketball',MLS:'MLS soccer','College hoops':'College basketball','College football':'College football'}[x.league]||x.league);const vs=x=>x.neutral?'vs.':'at';const len={NBA:2.4,NHL:2.6,'College hoops':2.1,NFL:3.3,'College football':3.6,MLB:3.1};
 const ring=(v,r,w,col,bg,anim)=>{const C=2*Math.PI*r,s=2*r+w;return `<svg viewBox="0 0 ${s} ${s}"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${bg}" stroke-width="${w}"/><circle class="v" cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${anim?0:C*v/100} ${C}" data-to="${C*v/100} ${C}"/></svg>`};
 let vis={n:1,v:1};
 try{const k='ledeoff-visits',today=new Date().toLocaleDateString('en-CA');let s=JSON.parse(localStorage.getItem(k)||'{}');
@@ -150,10 +151,10 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const chip=x=>{const s=st(x),m=Math.round((at(x.time)-Date.now())/6e4);
     return s==='over'?'<span class="chip">Likely over</span>':s==='live'?'<span class="chip live">Live</span>':m<=60?`<span class="chip soon">Starts in ${m} min</span>`:m<1440?`<span class="chip">In ${Math.floor(m/60)}h ${m%60}m</span>`:''};
   const g=d.games.slice().sort((a,b)=>b.score-a.score),t=g[0];
-  $('date').textContent=d.dateLabel+' · Game of the night';$('head').textContent=d.headline;$('zone').textContent='Times in '+zone;
+  $('date').textContent=d.dateLabel+' · Game of the night · '+sp(t);$('head').textContent=d.headline;$('zone').textContent='Times in '+zone;
   $('upd').textContent='Updated '+new Date(d.updated).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+'.';
   $('hero').setAttribute('style',cols(t));
-  $('vs').innerHTML=`<div class="tm d">${e(t.away)}<small>${e(t.awayRec||'')}</small></div><div class="at d">At</div><div class="tm r d">${e(t.home)}<small>${e(t.homeRec||'')}</small></div>`;
+  $('vs').innerHTML=`<div class="tm d">${e(t.away)}<small>${e(t.awayRec||'')}</small></div><div class="at d">${t.neutral?'Vs':'At'}</div><div class="tm r d">${e(t.home)}<small>${e(t.homeRec||'')}</small></div>`;
   $('why').textContent=t.why;
   const inj=x=>x&&x.injury&&x.injury.text?x.injury:null,itime=j=>j.at?' · '+e(new Date(j.at).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})):'';
   if(inj(t)){const al=$('alert');al.innerHTML=`<b>Injury update</b><span>${e(inj(t).text)}${itime(inj(t))}</span>`;al.hidden=false}
@@ -162,14 +163,14 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   $('skip').innerHTML=(d.skip||[]).map(x=>`<div class="rv"><b>${e(x.game)}</b><span>${e(x.reason)}</span></div>`).join('');
   $('src').innerHTML='Sources: '+(d.sources||[]).map(s=>`<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.title)}</a>`).join(' · ');
   const bySt=g.slice().sort((a,b)=>at(a.time)-at(b.time));
-  const tickItems=()=>bySt.map(x=>`<span>${st(x)==='live'?'<i class="chip live" style="font-style:normal">Live</i>':''}${e(when(x))} <em>·</em> ${e(x.away)} at ${e(x.home)} <em>${e(x.tv)}</em></span>`).join('');
+  const tickItems=()=>bySt.map(x=>`<span>${st(x)==='live'?'<i class="chip live" style="font-style:normal">Live</i>':''}${e(when(x))} <em>·</em> ${e(x.away)} ${vs(x)} ${e(x.home)} <em>${e(sp(x))} · ${e(x.tv)}</em></span>`).join('');
   let first=true;
   const paint=()=>{
     const ti=tickItems();$('tr').innerHTML=ti+ti;
     const s=st(t);
     $('bar').innerHTML=`<div class="ring">${ring(t.score,42,10,'#fce300','#ffffff33',first)}<b>${e(t.score)}</b></div><div><div class="k">${s==='live'?'Happening now':s==='over'?'Final stretch is done':'Tip-off in'}</div>${s==='live'?'<span class="livebig">Live</span>':s==='over'?'<div class="tv">Catch the highlights</div>':'<div class="clock" id="clk"></div>'}</div><div><div class="k">Watch on</div><div class="tv">${e(t.tv)}</div><div class="tv" style="font-weight:500;opacity:.85">${e(when(t))} ${e(zone)}</div></div>`;
-    $('strip').innerHTML=bySt.map(x=>`<a href="#g${g.indexOf(x)+1}" style="${cols(x)}"><small>${e(x.league)}</small><time>${e(when(x))}</time><span>${e(x.away)} at ${e(x.home)}</span><small>${e(x.tv)}</small></a>`).join('');
-    $('cards').innerHTML=g.map((x,i)=>`<article class="c rv${first?'':' in'}" id="g${i+1}" style="${cols(x)}"><span class="no">${i+1}</span><div class="top"><div class="mini">${ring(x.score,24,6,i<3?'#006747':'#9ba39f','#ecebe5',first)}<b>${e(x.score)}</b></div><div><div class="lg">No. ${i+1} · ${e(x.league)}</div><h3 class="d">${e(x.away)} at ${e(x.home)}</h3></div></div><div class="meta">${inj(x)?'<span class="chip live" style="background:#e11d2a">Injury update</span>':''}${chip(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${inj(x)?`<p class="injl">${e(inj(x).text)}${itime(inj(x))}</p>`:''}${x.awayRec||x.homeRec?`<div class="rec">${[x.awayRec&&e(x.away)+' '+e(x.awayRec),x.homeRec&&e(x.home)+' '+e(x.homeRec)].filter(Boolean).join(' · ')}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</article>`).join('');
+    $('strip').innerHTML=bySt.map(x=>`<a href="#g${g.indexOf(x)+1}" style="${cols(x)}"><small>${e(sp(x))}</small><time>${e(when(x))}</time><span>${e(x.away)} ${vs(x)} ${e(x.home)}</span><small>${e(x.tv)}</small></a>`).join('');
+    $('cards').innerHTML=g.map((x,i)=>`<article class="c rv${first?'':' in'}" id="g${i+1}" style="${cols(x)}"><span class="no">${i+1}</span><div class="top"><div class="mini">${ring(x.score,24,6,i<3?'#006747':'#9ba39f','#ecebe5',first)}<b>${e(x.score)}</b></div><div><div class="lg">No. ${i+1} · ${e(sp(x))}</div><h3 class="d">${e(x.away)} ${vs(x)} ${e(x.home)}</h3></div></div><div class="meta">${inj(x)?'<span class="chip live" style="background:#e11d2a">Injury update</span>':''}${chip(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${inj(x)?`<p class="injl">${e(inj(x).text)}${itime(inj(x))}</p>`:''}${x.awayRec||x.homeRec?`<div class="rec">${[x.awayRec&&e(x.away)+' '+e(x.awayRec),x.homeRec&&e(x.home)+' '+e(x.homeRec)].filter(Boolean).join(' · ')}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</article>`).join('');
     if(first){requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('circle.v').forEach(c=>c.setAttribute('stroke-dasharray',c.dataset.to))));first=false}
     reveal();tickClk();
   };
@@ -180,4 +181,6 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
 }).catch(()=>{$('main').innerHTML='<p class="err">Today\'s slate could not load. Try again in a minute.</p>'});
 }
 </script>
+</body></html>
+
 </body></html>
