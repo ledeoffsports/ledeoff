@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-16",
+ "dateLabel": "Wednesday, December 16",
+ "updated": "2026-12-16T19:30:00-05:00",
+ "headline": "Lakers at Wolves is the game of the night, with Heat at Grizzlies a strong undercard",
+ "summary": "A heavy NBA night with 13 games. Two top-five Western teams meet late on ESPN, the Spurs bring the league's best record to Toronto, and Heat at Grizzlies is the sleeper.",
+ "games": [
+  {
+   "score": 92,
+   "league": "NBA",
+   "away": "Lakers",
+   "awayRec": "19-6",
+   "home": "Timberwolves",
+   "homeRec": "20-7",
+   "time": "21:30",
+   "tv": "ESPN",
+   "tags": [
+    "Top teams",
+    "Close spread",
+    "Star power"
+   ],
+   "why": "Two of the West's best records, and the line is tight (Wolves by about 3). Luka Doncic leads LA into Minneapolis.",
+   "watch": "Late tip, so catch the 4th quarter if you are up."
+  },
+  {
+   "score": 81,
+   "league": "NBA",
+   "away": "Heat",
+   "awayRec": "17-8",
+   "home": "Grizzlies",
+   "homeRec": "18-9",
+   "time": "20:00",
+   "tv": "Local",
+   "tags": [
+    "Top teams",
+    "Sleeper"
+   ],
+   "why": "Quietly the best matchup by record after the late game. Two teams on a .680 pace that rarely meet.",
+   "watch": "Best of the 8:00 window."
+  },
+  {
+   "score": 78,
+   "league": "NBA",
+   "away": "Spurs",
+   "awayRec": "21-5",
+   "home": "Raptors",
+   "homeRec": "",
+   "time": "19:30",
+   "tv": "Local",
+   "tags": [
+    "Best record",
+    "Star power"
+   ],
+   "why": "San Antonio has the league's best record and is going for a sixth straight win. Wembanyama is questionable (glute) after his 39-point night in Cleveland.",
+   "watch": "Check before tip: if Wemby sits, this drops a tier."
+  },
+  {
+   "score": 70,
+   "league": "NBA",
+   "away": "Cavaliers",
+   "awayRec": "",
+   "home": "Magic",
+   "homeRec": "",
+   "time": "19:00",
+   "tv": "Local TV / DAZN",
+   "tags": [
+    "Revenge game",
+    "Back-to-back"
+   ],
+   "why": "Cleveland lost to the Spurs last night and plays again tonight. Orlando beat the Cavs on Dec. 6, but Banchero and Franz Wagner are both out. Magic favored by about 4.",
+   "watch": "Donovan Mitchell just moved into 9th on the Cavs' all-time scoring list."
+  },
+  {
+   "score": 66,
+   "league": "College hoops",
+   "away": "Memphis",
+   "awayRec": "",
+   "home": "Texas",
+   "homeRec": "",
+   "time": "21:00",
+   "tv": "ESPN2",
+   "tags": [
+    "Ranked team",
+    "Tempo clash"
+   ],
+   "why": "The best college game on a quiet night. Memphis wants to run; Texas is a big favorite (about 15) at home.",
+   "watch": "Likely lopsided; watch the first half to see if Memphis can push the pace."
+  },
+  {
+   "score": 62,
+   "league": "NHL",
+   "away": "Rangers",
+   "awayRec": "",
+   "home": "Flyers",
+   "homeRec": "",
+   "time": "19:30",
+   "tv": "TNT / truTV / HBO Max",
+   "tags": [
+    "Rivalry",
+    "National TV"
+   ],
+   "why": "Old Metropolitan rivals on national TV. The best hockey option of a four-game night.",
+   "watch": ""
+  },
+  {
+   "score": 58,
+   "league": "NBA",
+   "away": "Mavericks",
+   "awayRec": "14-10",
+   "home": "Nets",
+   "homeRec": "",
+   "time": "19:30",
+   "tv": "Local",
+   "tags": [
+    "Rising star"
+   ],
+   "why": "Cooper Flagg is on a run: 35 points and 11 assists against Milwaukee on Monday.",
+   "watch": "Watch Flagg's minutes, not the score."
+  }
+ ],
+ "skip": [
+  {
+   "game": "Warriors at Pacers",
+   "reason": "Steph Curry ruled out (elbow)."
+  },
+  {
+   "game": "Bucks at Rockets",
+   "reason": "Milwaukee is 5-22; Houston should roll."
+  },
+  {
+   "game": "Kings at Thunder",
+   "reason": "Sacramento is 3-21."
+  },
+  {
+   "game": "Wizards at Celtics",
+   "reason": "Boston won Monday's meeting 134-103."
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Big Lead: NBA TV schedule, Dec. 16",
+   "url": "https://www.thebiglead.com/nba-games-on-today-tv-schedule-for-wednesday-december-16/"
+  },
+  {
+   "title": "Cavs.com: Cavs at Magic preview",
+   "url": "https://www.nba.com/cavaliers/news/preview-cleorl-261216"
+  },
+  {
+   "title": "Ball Exclusives: NBA standings in mid-December",
+   "url": "https://ballexclusives.com/nba-standings-mid-december/"
+  },
+  {
+   "title": "Sportsbrackets: college basketball on TV today",
+   "url": "https://sportsbrackets.net/2026/12/16/college-basketball-on-tv-today/"
+  },
+  {
+   "title": "GSM Global: NHL Dec. 16 schedule",
+   "url": "https://gsmglobalnews.com/article/d20261216-bfre8.html"
+  },
+  {
+   "title": "NBC Sports: Curry ruled out",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/stephen-curry-elbow-ruled-out-wednesday"
+  }
+ ],
+ "etOffset": "-05:00"
+}
