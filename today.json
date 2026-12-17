@@ -20,7 +20,9 @@
     "Star power"
    ],
    "why": "Two of the West's best records, and the line is tight (Wolves by about 3). Luka Doncic leads LA into Minneapolis.",
-   "watch": "Late tip, so catch the 4th quarter if you are up."
+   "watch": "Late tip, so catch the 4th quarter if you are up.",
+   "awayColor": "#552583",
+   "homeColor": "#236192"
   },
   {
    "score": 81,
@@ -36,7 +38,9 @@
     "Sleeper"
    ],
    "why": "Quietly the best matchup by record after the late game. Two teams on a .680 pace that rarely meet.",
-   "watch": "Best of the 8:00 window."
+   "watch": "Best of the 8:00 window.",
+   "awayColor": "#98002E",
+   "homeColor": "#5D76A9"
   },
   {
    "score": 78,
@@ -52,7 +56,9 @@
     "Star power"
    ],
    "why": "San Antonio has the league's best record and is going for a sixth straight win. Wembanyama is questionable (glute) after his 39-point night in Cleveland.",
-   "watch": "Check before tip: if Wemby sits, this drops a tier."
+   "watch": "Check before tip: if Wemby sits, this drops a tier.",
+   "awayColor": "#3a3a3a",
+   "homeColor": "#CE1141"
   },
   {
    "score": 70,
@@ -68,7 +74,9 @@
     "Back-to-back"
    ],
    "why": "Cleveland lost to the Spurs last night and plays again tonight. Orlando beat the Cavs on Dec. 6, but Banchero and Franz Wagner are both out. Magic favored by about 4.",
-   "watch": "Donovan Mitchell just moved into 9th on the Cavs' all-time scoring list."
+   "watch": "Donovan Mitchell just moved into 9th on the Cavs' all-time scoring list.",
+   "awayColor": "#860038",
+   "homeColor": "#0077C0"
   },
   {
    "score": 66,
@@ -84,7 +92,9 @@
     "Tempo clash"
    ],
    "why": "The best college game on a quiet night. Memphis wants to run; Texas is a big favorite (about 15) at home.",
-   "watch": "Likely lopsided; watch the first half to see if Memphis can push the pace."
+   "watch": "Likely lopsided; watch the first half to see if Memphis can push the pace.",
+   "awayColor": "#003087",
+   "homeColor": "#BF5700"
   },
   {
    "score": 62,
@@ -100,7 +110,9 @@
     "National TV"
    ],
    "why": "Old Metropolitan rivals on national TV. The best hockey option of a four-game night.",
-   "watch": ""
+   "watch": "",
+   "awayColor": "#0038A8",
+   "homeColor": "#F74902"
   },
   {
    "score": 58,
@@ -115,7 +127,9 @@
     "Rising star"
    ],
    "why": "Cooper Flagg is on a run: 35 points and 11 assists against Milwaukee on Monday.",
-   "watch": "Watch Flagg's minutes, not the score."
+   "watch": "Watch Flagg's minutes, not the score.",
+   "awayColor": "#00538C",
+   "homeColor": "#111111"
   }
  ],
  "skip": [
