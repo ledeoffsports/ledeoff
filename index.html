@@ -90,6 +90,10 @@ section{padding:52px 0 8px}
 .next{margin-top:60px;position:relative;overflow:hidden;background:var(--g);color:#fff;border-radius:30px;padding:clamp(26px,5vw,48px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center}
 .next h2{font-size:clamp(36px,6vw,64px);margin:6px 0 10px}
 .next p{margin:0;opacity:.85}
+.stk{display:flex;gap:12px;margin:20px 0 10px;flex-wrap:wrap}
+.sn{background:#ffffff1f;border:1px solid #ffffff33;border-radius:16px;padding:12px 18px;display:flex;align-items:baseline;gap:10px}
+.sn b{font:400 clamp(40px,6vw,56px)/1 Anton,sans-serif;color:var(--y)}
+.sn span{font-weight:700;font-size:15px}
 .next .share{background:var(--y);color:var(--ink)}
 @media(max-width:700px){.next{grid-template-columns:1fr}}
 .how{font-size:14px;color:var(--soft);margin:30px 0 0;max-width:50em}
@@ -109,7 +113,7 @@ footer a{color:inherit}
 <section><div class="sh"><h2 class="d">Tonight</h2><span id="zone"></span></div><div class="strip" id="strip"></div></section>
 <section><div class="sh"><h2 class="d">The rankings</h2><span>Scored out of 100</span></div><div class="cards" id="cards"></div></section>
 <section><div class="sh"><h2 class="d">Safe to skip</h2></div><div class="skip" id="skip"></div></section>
-<div class="next rv"><div class="grain"></div><div style="position:relative"><div class="k">Tomorrow's picks drop in</div><h2 class="d" id="cd">--:--:--</h2><p>New slate every morning at 9 ET. Don't break the streak.</p></div><button class="share" id="share2" type="button" style="position:relative">Send to a friend</button></div>
+<div class="next rv"><div class="grain"></div><div style="position:relative"><div class="k">Tomorrow's picks drop in</div><h2 class="d" id="cd">--:--:--</h2><p>New slate every morning at 9 ET.</p><div class="stk" id="stk"></div><p id="stm"></p></div><button class="share" id="share2" type="button" style="position:relative">Send to a friend</button></div>
 <p class="how">Every game is scored on team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team is favored. <span id="upd"></span></p>
 </main>
 <footer><div class="w" id="src"></div></footer>
@@ -120,9 +124,14 @@ const $=i=>document.getElementById(i);
 const hex=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:null;
 const len={NBA:2.4,NHL:2.6,'College hoops':2.1,NFL:3.3,'College football':3.6,MLB:3.1};
 const ring=(v,r,w,col,bg,anim)=>{const C=2*Math.PI*r,s=2*r+w;return `<svg viewBox="0 0 ${s} ${s}"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${bg}" stroke-width="${w}"/><circle class="v" cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${anim?0:C*v/100} ${C}" data-to="${C*v/100} ${C}"/></svg>`};
+let vis={n:1,v:1};
 try{const k='ledeoff-visits',today=new Date().toLocaleDateString('en-CA');let s=JSON.parse(localStorage.getItem(k)||'{}');
-  if(s.last!==today){const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.n=s.last===y?(s.n||0)+1:1;s.last=today;localStorage.setItem(k,JSON.stringify(s))}
+  if(s.last!==today){const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.n=s.last===y?(s.n||0)+1:1;s.last=today}
+  s.v=(s.v||0)+1;localStorage.setItem(k,JSON.stringify(s));vis=s;
   if(s.n>1){$('streak').textContent=`Day ${s.n} streak`;$('streak').hidden=false}}catch(_){}
+{const n=vis.n||1,v=vis.v||1;
+  $('stk').innerHTML=`<div class="sn"><b>${n}</b><span>day${n===1?'':'s'} in a row</span></div><div class="sn"><b>${v}</b><span>visit${v===1?'':'s'}</span></div>`;
+  $('stm').textContent=n===1?'Come back tomorrow to start a streak.':`Come back tomorrow to make it ${n+1} days.`}
 const share=async b=>{const url=location.href.split('#')[0],t='Ledeoff: the best games to watch today';
   try{if(navigator.share){await navigator.share({title:t,url});return}await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(_){b.textContent=url}};
 $('share').onclick=()=>share($('share'));$('share2').onclick=()=>share($('share2'));
