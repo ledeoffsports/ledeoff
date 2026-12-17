@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ledeoff: today's best games</title>
-<meta name="claude:search" content="Ledeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, with a scrolling live ticker, a full-width game of the night split in both teams' colors, a flip-clock countdown to tip-off, animated score rings, ranked game cards with team-color edges, games to skip, a daily streak and a countdown to tomorrow's picks. Bold sports-broadcast design with condensed display type, like a TV network's game-night graphics.">
+<title>TheLedeoff: today's best games</title>
+<meta name="claude:search" content="TheLedeoff, a daily sports viewing guide for anyone in the United States. It ranks the day's games by how worth watching they are, with a scrolling live ticker, a full-width game of the night split in both teams' colors, a flip-clock countdown to tip-off, animated score rings, ranked game cards with team-color edges, games to skip, a daily streak and a countdown to tomorrow's picks. Bold sports-broadcast design with condensed display type, like a TV network's game-night graphics.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -104,7 +104,7 @@ footer a{color:inherit}
 .err{padding:80px 18px;text-align:center;color:var(--soft)}
 </style></head><body>
 <div class="tick"><b>Tonight</b><div class="tt"><div class="tr" id="tr"></div></div></div>
-<nav><div class="w"><span class="logo">Ledeoff<i>.</i></span><span class="streak" id="streak" hidden></span><button class="share" id="share" type="button">Share</button></div></nav>
+<nav><div class="w"><span class="logo">TheLedeoff<i>.</i></span><span class="streak" id="streak" hidden></span><button class="share" id="share" type="button">Share</button></div></nav>
 <header class="hero" id="hero"><div class="split"></div><div class="grain"></div><div class="w hin">
 <div class="date" id="date">Today's best games</div><p class="head" id="head">Loading today's slate…</p>
 <div class="vs" id="vs"></div><div class="bar" id="bar"></div><p class="why" id="why"></p>
@@ -132,7 +132,7 @@ try{const k='ledeoff-visits',today=new Date().toLocaleDateString('en-CA');let s=
 {const n=vis.n||1,v=vis.v||1;
   $('stk').innerHTML=`<div class="sn"><b>${n}</b><span>day${n===1?'':'s'} in a row</span></div><div class="sn"><b>${v}</b><span>visit${v===1?'':'s'}</span></div>`;
   $('stm').textContent=n===1?'Come back tomorrow to start a streak.':`Come back tomorrow to make it ${n+1} days.`}
-const share=async b=>{const url=location.href.split('#')[0],t='Ledeoff: the best games to watch today';
+const share=async b=>{const url=location.href.split('#')[0],t='TheLedeoff: the best games to watch today';
   try{if(navigator.share){await navigator.share({title:t,url});return}await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(_){b.textContent=url}};
 $('share').onclick=()=>share($('share'));$('share2').onclick=()=>share($('share2'));
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12}):null;
