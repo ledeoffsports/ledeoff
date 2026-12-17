@@ -114,7 +114,7 @@ footer a{color:inherit}
 <section><div class="sh"><h2 class="d">Tonight</h2><span id="zone"></span></div><div class="strip" id="strip"></div></section>
 <section><div class="sh"><h2 class="d">The rankings</h2><span>Scored out of 100</span></div><div class="cards" id="cards"></div></section>
 <section><div class="sh"><h2 class="d">Safe to skip</h2></div><div class="skip" id="skip"></div></section>
-<div class="next rv"><div class="grain"></div><div style="position:relative"><div class="k">Tomorrow's picks drop in</div><h2 class="d" id="cd">--:--:--</h2><p>New slate every morning at 9 ET.</p><div class="stk" id="stk"></div><p id="stm"></p></div><button class="share" id="share2" type="button" style="position:relative">Send to a friend</button></div>
+<div class="next rv"><div class="grain"></div><div style="position:relative"><div class="k" id="cdl">Tomorrow's picks drop in</div><h2 class="d" id="cd">--:--:--</h2><p>New slate every morning at 9 ET.</p><div class="stk" id="stk"></div><p id="stm"></p></div><button class="share" id="share2" type="button" style="position:relative">Send to a friend</button></div>
 <p class="how">Every game is scored on team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team is favored. <span id="upd"></span></p>
 </main>
 <footer><div class="w" id="src"></div></footer>
@@ -171,7 +171,7 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   };
   const p2=v=>String(v).padStart(2,'0');
   const tickClk=()=>{const c=$('clk');if(c){let s=Math.max(0,Math.floor((at(t.time)-Date.now())/1e3));c.innerHTML=[p2(Math.floor(s/3600)),p2(Math.floor(s%3600/60)),p2(s%60)].map(v=>`<span>${v}</span>`).join('<i>:</i>')}
-    let n=new Date(`${d.date}T09:00:00${off}`).getTime()+864e5;while(n<Date.now())n+=864e5;const s=Math.floor((n-Date.now())/1e3);$('cd').textContent=`${p2(Math.floor(s/3600))}:${p2(Math.floor(s%3600/60))}:${p2(s%60)}`};
+    let n=new Date(`${d.date}T09:00:00${off}`).getTime()+864e5;while(n<Date.now())n+=864e5;const s=Math.floor((n-Date.now())/1e3),etd=x=>new Date(x).toLocaleDateString('en-CA',{timeZone:'America/New_York'});$('cdl').textContent=(etd(n)===etd(Date.now())?'Today':'Tomorrow')+"'s picks drop in";$('cd').textContent=`${p2(Math.floor(s/3600))}:${p2(Math.floor(s%3600/60))}:${p2(s%60)}`};
   paint();setInterval(paint,6e4);setInterval(tickClk,1e3);
 }).catch(()=>{$('main').innerHTML='<p class="err">Today\'s slate could not load. Try again in a minute.</p>'});
 }
