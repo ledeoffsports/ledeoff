@@ -15,7 +15,7 @@ textarea{width:100%;min-height:150px;font:16px/1.45 inherit;padding:12px;border:
 button{margin-top:8px;font:700 15px inherit;border:0;border-radius:99px;padding:11px 18px;min-height:44px;background:#0d0f0e;color:#fff;cursor:pointer}
 a.dl{display:inline-block;margin-top:10px;font-weight:700;color:#006747}
 </style></head><body><main>
-<h1>Today's post</h1><p class="s" id="d">Made fresh every morning at 9 ET.</p>
+<h1>Today's post</h1><p class="s" id="d">Made fresh every morning at 6 ET.</p>
 <img id="img" src="today.png" alt="Today's TheLedeoff graphic: the game of the night and the next best games with start times">
 <p class="hint">On a phone, press and hold the picture and choose Save to Photos. <a class="dl" href="today.png">Open full size</a></p>
 <h2>Instagram caption</h2><textarea id="ig" readonly></textarea><button type="button" data-t="ig">Copy Instagram caption</button>
@@ -24,7 +24,7 @@ a.dl{display:inline-block;margin-top:10px;font-weight:700;color:#006747}
 <script>
 {
 const $=i=>document.getElementById(i);
-fetch('captions.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{$('ig').value=c.instagram||'';$('x').value=c.x||'';if(c.dateLabel)$('d').textContent=c.dateLabel+' · made fresh every morning at 9 ET.'}).catch(()=>{});
+fetch('captions.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{$('ig').value=c.instagram||'';$('x').value=c.x||'';if(c.dateLabel)$('d').textContent=c.dateLabel+' · made fresh every morning at 6 ET.'}).catch(()=>{});
 $('img').src='today.png?v='+Date.now();
 document.querySelectorAll('button[data-t]').forEach(b=>b.onclick=async()=>{const t=$(b.dataset.t);try{await navigator.clipboard.writeText(t.value);b.textContent='Copied'}catch(_){t.select();b.textContent='Selected, now copy'}});
 }

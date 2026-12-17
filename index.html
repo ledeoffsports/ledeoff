@@ -54,6 +54,7 @@ button:hover{transform:translateY(-1px)}button:focus-visible{outline:3px solid v
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
 .ring circle.v{transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1)}
 .ring b{position:absolute;inset:0;display:grid;place-items:center;font:400 38px Anton,sans-serif}
+.alert{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:#e11d2a;color:#fff;font-weight:700;font-size:15px;line-height:1.35;padding:9px 14px;border-radius:12px;max-width:44em}.alert b{background:#fff;color:#e11d2a;border-radius:6px;padding:1px 7px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;flex:none}
 .why{max-width:44em;margin:22px auto 0;text-align:center;font-size:18px;font-weight:500}
 @media(max-width:640px){.vs{grid-template-columns:1fr;gap:6px}.tm.r{text-align:left}.at{width:46px;font-size:20px}.bar{justify-content:flex-start}}
 /* sections */
@@ -107,14 +108,14 @@ footer a{color:inherit}
 <div class="tick"><b>Tonight</b><div class="tt"><div class="tr" id="tr"></div></div></div>
 <nav><div class="w"><span class="logo">TheLedeoff<i>.</i></span><span class="streak" id="streak" hidden></span><button class="share" id="share" type="button">Share</button></div></nav>
 <header class="hero" id="hero"><div class="split"></div><div class="grain"></div><div class="w hin">
-<div class="date" id="date">Today's best games</div><p class="head" id="head">Loading today's slate…</p>
+<div class="date" id="date">Today's best games</div><p class="head" id="head">Loading today's slate…</p><div class="alert" id="alert" hidden></div>
 <div class="vs" id="vs"></div><div class="bar" id="bar"></div><p class="why" id="why"></p>
 </div></header>
 <main id="main" class="w">
 <section><div class="sh"><h2 class="d">Tonight</h2><span id="zone"></span></div><div class="strip" id="strip"></div></section>
 <section><div class="sh"><h2 class="d">The rankings</h2><span>Scored out of 100</span></div><div class="cards" id="cards"></div></section>
 <section><div class="sh"><h2 class="d">Safe to skip</h2></div><div class="skip" id="skip"></div></section>
-<div class="next rv"><div class="grain"></div><div style="position:relative"><div class="k" id="cdl">Tomorrow's picks drop in</div><h2 class="d" id="cd">--:--:--</h2><p>New slate every morning at 9 ET.</p><div class="stk" id="stk"></div><p id="stm"></p></div><button class="share" id="share2" type="button" style="position:relative">Send to a friend</button></div>
+<div class="next rv"><div class="grain"></div><div style="position:relative"><div class="k" id="cdl">Tomorrow's picks drop in</div><h2 class="d" id="cd">--:--:--</h2><p>New slate every morning at 6 ET.</p><div class="stk" id="stk"></div><p id="stm"></p></div><button class="share" id="share2" type="button" style="position:relative">Send to a friend</button></div>
 <p class="how">Every game is scored on team quality, how close the betting line is, playoff and rivalry stakes, whether the stars are playing, and the day's storylines. No team is favored. <span id="upd"></span></p>
 </main>
 <footer><div class="w" id="src"></div></footer>
@@ -153,6 +154,7 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   $('hero').setAttribute('style',cols(t));
   $('vs').innerHTML=`<div class="tm d">${e(t.away)}<small>${e(t.awayRec||'')}</small></div><div class="at d">At</div><div class="tm r d">${e(t.home)}<small>${e(t.homeRec||'')}</small></div>`;
   $('why').textContent=t.why;
+  if(d.alert&&d.alert.text){const al=$('alert');al.innerHTML=`<b>Injury update</b><span>${e(d.alert.text)}${d.alert.at?' · '+e(new Date(d.alert.at).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})):''}</span>`;al.hidden=false}
   const fit=()=>document.querySelectorAll('.tm').forEach(n=>{n.style.fontSize='';let f=parseFloat(getComputedStyle(n).fontSize);while(n.scrollWidth>n.clientWidth+1&&f>24){f-=2;n.style.fontSize=f+'px'}});
   fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
   $('skip').innerHTML=(d.skip||[]).map(x=>`<div class="rv"><b>${e(x.game)}</b><span>${e(x.reason)}</span></div>`).join('');
@@ -165,13 +167,13 @@ fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
     const s=st(t);
     $('bar').innerHTML=`<div class="ring">${ring(t.score,42,10,'#fce300','#ffffff33',first)}<b>${e(t.score)}</b></div><div><div class="k">${s==='live'?'Happening now':s==='over'?'Final stretch is done':'Tip-off in'}</div>${s==='live'?'<span class="livebig">Live</span>':s==='over'?'<div class="tv">Catch the highlights</div>':'<div class="clock" id="clk"></div>'}</div><div><div class="k">Watch on</div><div class="tv">${e(t.tv)}</div><div class="tv" style="font-weight:500;opacity:.85">${e(when(t))} ${e(zone)}</div></div>`;
     $('strip').innerHTML=bySt.map(x=>`<a href="#g${g.indexOf(x)+1}" style="${cols(x)}"><small>${e(x.league)}</small><time>${e(when(x))}</time><span>${e(x.away)} at ${e(x.home)}</span><small>${e(x.tv)}</small></a>`).join('');
-    $('cards').innerHTML=g.map((x,i)=>`<article class="c rv${first?'':' in'}" id="g${i+1}" style="${cols(x)}"><span class="no">${i+1}</span><div class="top"><div class="mini">${ring(x.score,24,6,i<3?'#006747':'#9ba39f','#ecebe5',first)}<b>${e(x.score)}</b></div><div><div class="lg">No. ${i+1} · ${e(x.league)}</div><h3 class="d">${e(x.away)} at ${e(x.home)}</h3></div></div><div class="meta">${chip(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${x.awayRec||x.homeRec?`<div class="rec">${[x.awayRec&&e(x.away)+' '+e(x.awayRec),x.homeRec&&e(x.home)+' '+e(x.homeRec)].filter(Boolean).join(' · ')}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</article>`).join('');
+    $('cards').innerHTML=g.map((x,i)=>`<article class="c rv${first?'':' in'}" id="g${i+1}" style="${cols(x)}"><span class="no">${i+1}</span><div class="top"><div class="mini">${ring(x.score,24,6,i<3?'#006747':'#9ba39f','#ecebe5',first)}<b>${e(x.score)}</b></div><div><div class="lg">No. ${i+1} · ${e(x.league)}</div><h3 class="d">${e(x.away)} at ${e(x.home)}</h3></div></div><div class="meta">${i===0&&d.alert&&d.alert.text?'<span class="chip live" style="background:#e11d2a">Injury update</span>':''}${chip(x)}<span>${e(when(x))} · ${e(x.tv)}</span></div>${x.awayRec||x.homeRec?`<div class="rec">${[x.awayRec&&e(x.away)+' '+e(x.awayRec),x.homeRec&&e(x.home)+' '+e(x.homeRec)].filter(Boolean).join(' · ')}</div>`:''}<p>${e(x.why)}</p>${x.watch?`<p class="tip">${e(x.watch)}</p>`:''}</article>`).join('');
     if(first){requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('circle.v').forEach(c=>c.setAttribute('stroke-dasharray',c.dataset.to))));first=false}
     reveal();tickClk();
   };
   const p2=v=>String(v).padStart(2,'0');
   const tickClk=()=>{const c=$('clk');if(c){let s=Math.max(0,Math.floor((at(t.time)-Date.now())/1e3));c.innerHTML=[p2(Math.floor(s/3600)),p2(Math.floor(s%3600/60)),p2(s%60)].map(v=>`<span>${v}</span>`).join('<i>:</i>')}
-    let n=new Date(`${d.date}T09:00:00${off}`).getTime()+864e5;while(n<Date.now())n+=864e5;const s=Math.floor((n-Date.now())/1e3),etd=x=>new Date(x).toLocaleDateString('en-CA',{timeZone:'America/New_York'});$('cdl').textContent=(etd(n)===etd(Date.now())?'Today':'Tomorrow')+"'s picks drop in";$('cd').textContent=`${p2(Math.floor(s/3600))}:${p2(Math.floor(s%3600/60))}:${p2(s%60)}`};
+    let n=new Date(`${d.date}T06:00:00${off}`).getTime()+864e5;while(n<Date.now())n+=864e5;const s=Math.floor((n-Date.now())/1e3),etd=x=>new Date(x).toLocaleDateString('en-CA',{timeZone:'America/New_York'});$('cdl').textContent=(etd(n)===etd(Date.now())?'Today':'Tomorrow')+"'s picks drop in";$('cd').textContent=`${p2(Math.floor(s/3600))}:${p2(Math.floor(s%3600/60))}:${p2(s%60)}`};
   paint();setInterval(paint,6e4);setInterval(tickClk,1e3);
 }).catch(()=>{$('main').innerHTML='<p class="err">Today\'s slate could not load. Try again in a minute.</p>'});
 }
