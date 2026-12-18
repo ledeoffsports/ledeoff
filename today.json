@@ -1,192 +1,187 @@
 {
- "date": "2026-12-17",
- "dateLabel": "Thursday, December 17",
+ "date": "2026-12-18",
+ "dateLabel": "Friday, December 18",
  "etOffset": "-05:00",
- "updated": "2026-12-17T08:31:27-05:00",
- "headline": "A light Thursday led by the women's college volleyball Final Four, plus 49ers at Chargers in the NFL",
- "summary": "The best viewing tonight is women's college volleyball: the NCAA national semifinals, starting with a rematch of the 2024 title match. In pro football, Thursday Night Football has the 12-1 49ers, but they are 12.5-point favorites. NBA basketball is thin with three games, led by Mavericks at 76ers on NBA TV.",
+ "updated": "2026-12-18T05:47:05-05:00",
+ "headline": "College football playoff night: defending champ Indiana visits BYU in a first-round toss-up",
+ "summary": "The College Football Playoff starts tonight in college football, with defending national champion Indiana at unbeaten-at-home BYU and the line near a pick'em. In pro hockey, the NHL-leading Hurricanes visit the Avalanche, and in pro basketball the Lakers and Timberwolves meet again two days after a three-point game.",
  "games": [
   {
-   "score": 84,
-   "league": "Women's college volleyball",
-   "away": "Louisville",
-   "awayRec": "32-4",
-   "home": "Penn State",
-   "homeRec": "27-6",
-   "time": "18:30",
-   "tv": "ESPN",
-   "tags": [
-    "Final Four",
-    "Title rematch",
-    "Top seeds"
-   ],
-   "why": "Women's college volleyball: an NCAA national semifinal in San Antonio and a rematch of the 2024 title match, which Penn State won. Penn State knocked out top overall seed Nebraska and is chasing a ninth national title.",
-   "watch": "Kennedy Martin for Penn State against Louisville's Chloe Chicoine and Kalyssa Blackshear.",
-   "awayColor": "#AD0000",
-   "homeColor": "#041E42",
-   "neutral": true
-  },
-  {
-   "score": 80,
-   "league": "Women's college volleyball",
-   "away": "Pitt",
-   "awayRec": "33-1",
-   "home": "Wisconsin",
-   "homeRec": "26-8",
-   "time": "21:00",
-   "tv": "ESPN",
-   "tags": [
-    "Final Four",
-    "Star power"
-   ],
-   "why": "The second women's college volleyball semifinal. Pitt has reached six straight semifinals without making a title match, and two-time national player of the year Olivia Babcock is in her final season.",
-   "watch": "Start time slides if the first semifinal runs long.",
-   "awayColor": "#003594",
-   "homeColor": "#C5050C",
-   "neutral": true
-  },
-  {
-   "score": 72,
-   "league": "NFL",
-   "away": "49ers",
-   "awayRec": "12-1",
-   "home": "Chargers",
-   "homeRec": "2-11",
-   "time": "20:15",
-   "tv": "Prime Video",
-   "tags": [
-    "Prime time",
-    "Top team",
-    "Big favorite"
-   ],
-   "why": "Pro football on Thursday night. The 49ers rank first in offensive efficiency and are chasing the NFC's top seed, but the Chargers are 2-11 and San Francisco is favored by 12.5, so it may be decided early.",
-   "watch": "Watch the first half; switch to volleyball if the 49ers pull away.",
-   "awayColor": "#AA0000",
-   "homeColor": "#0080C6"
-  },
-  {
-   "score": 70,
-   "league": "NBA",
-   "away": "Mavericks",
-   "awayRec": "15-10",
-   "home": "76ers",
-   "homeRec": "18-9",
-   "time": "19:00",
-   "tv": "NBA TV",
-   "tags": [
-    "Rising star",
-    "Streaks"
-   ],
-   "why": "Pro basketball. Cooper Flagg has scored 35 in each of his last two games and Dallas has won three straight, while Philadelphia has lost four in a row.",
-   "watch": "Flagg against Tyrese Maxey is the matchup to follow.",
-   "awayColor": "#00538C",
-   "homeColor": "#006BB6",
-   "injury": {
-    "text": "Kyrie Irving ruled out (knee).",
-    "at": "2026-12-17T15:43:14-05:00"
-   }
-  },
-  {
-   "score": 68,
-   "league": "NHL",
-   "away": "Stars",
-   "awayRec": "",
-   "home": "Oilers",
-   "homeRec": "",
+   "score": 92,
+   "league": "College football",
+   "away": "Indiana",
+   "awayRec": "11-2",
+   "home": "BYU",
+   "homeRec": "10-2",
+   "awayColor": "#990000",
+   "homeColor": "#002E5D",
    "time": "20:00",
-   "tv": "Local TV",
+   "tv": "ESPN",
    "tags": [
-    "Playoff rematch",
-    "Star power"
+    "Playoff",
+    "Defending champ",
+    "Toss-up line"
    ],
-   "why": "Pro hockey. These teams met in the Western Conference final in two of the last three seasons, and McDavid and Draisaitl face Rantanen and Robertson.",
-   "watch": "Jake Oettinger has six shutouts this season.",
-   "awayColor": "#006847",
-   "homeColor": "#041E42"
+   "why": "College football: a first-round playoff game. Defending champion Indiana goes on the road to BYU, which is 7-0 at home, with the line flipping between the two teams; the winner plays No. 1 Georgia on New Year's Day.",
+   "watch": "BYU quarterback Bear Bachmeier has a school-record 13 rushing touchdowns and has never lost at home."
+  },
+  {
+   "score": 75,
+   "league": "NHL",
+   "away": "Hurricanes",
+   "awayRec": "26-5-3",
+   "home": "Avalanche",
+   "homeRec": "21-9-4",
+   "awayColor": "#CE1126",
+   "homeColor": "#6F263D",
+   "time": "21:00",
+   "tv": "ESPN+",
+   "tags": [
+    "Top team",
+    "First meeting"
+   ],
+   "why": "Pro hockey. Carolina leads the NHL in points and is off to the best start in team history, and Colorado is 10-3-1 even without injured star Nathan MacKinnon.",
+   "watch": "Cale Makar leads Colorado in points; Sebastian Aho has 45 for Carolina."
+  },
+  {
+   "score": 71,
+   "league": "NBA",
+   "away": "Lakers",
+   "awayRec": "20-6",
+   "home": "Timberwolves",
+   "homeRec": "20-8",
+   "awayColor": "#552583",
+   "homeColor": "#0C2340",
+   "time": "20:00",
+   "tv": "Local TV / NBA League Pass",
+   "tags": [
+    "Rematch",
+    "Top West teams"
+   ],
+   "why": "Pro basketball. Two of the West's top four teams meet again after the Lakers won 121-118 in Minnesota earlier this week; Anthony Edwards is out for Minnesota.",
+   "watch": "Check Luka Doncic's status before tip; he is questionable with a calf issue."
+  },
+  {
+   "score": 66,
+   "league": "NBA",
+   "away": "Rockets",
+   "awayRec": "20-7",
+   "home": "Grizzlies",
+   "homeRec": "19-9",
+   "awayColor": "#CE1141",
+   "homeColor": "#12173F",
+   "time": "20:00",
+   "tv": "Local TV / NBA League Pass",
+   "tags": [
+    "Winning teams",
+    "West race"
+   ],
+   "why": "Pro basketball. The third- and fifth-place teams in the West, though Memphis is missing five players including rookie Cameron Boozer.",
+   "watch": ""
   },
   {
    "score": 62,
-   "league": "NHL",
-   "away": "Maple Leafs",
-   "awayRec": "",
-   "home": "Devils",
-   "homeRec": "",
-   "time": "19:30",
-   "tv": "ESPN+ / Hulu",
+   "league": "College football",
+   "away": "Cincinnati",
+   "awayRec": "6-6",
+   "home": "Alabama",
+   "homeRec": "9-3",
+   "awayColor": "#E00122",
+   "homeColor": "#9E1B32",
+   "time": "14:30",
+   "tv": "ESPN",
    "tags": [
-    "High scoring",
-    "Star power"
+    "Bowl game",
+    "Afternoon"
    ],
-   "why": "Pro hockey. New Jersey scores over four goals a game and is 14-4 at home, while Toronto has dropped four of its last five.",
-   "watch": "Jack Hughes leads the Devils with 48 points.",
-   "awayColor": "#00205B",
-   "homeColor": "#CE1126"
+   "why": "College football: the Gasparilla Bowl in Tampa. No. 13 Alabama just missed the playoff and is favored by about 14, with several players sitting out for the NFL Draft.",
+   "watch": "Good afternoon background game; Cincinnati is led by an interim coach.",
+   "neutral": true
   },
   {
-   "score": 56,
-   "league": "NBA",
-   "away": "Hawks",
-   "awayRec": "15-10",
-   "home": "Nuggets",
-   "homeRec": "14-10",
-   "time": "21:00",
-   "tv": "Local TV",
+   "score": 60,
+   "league": "College football",
+   "away": "UConn",
+   "awayRec": "7-5",
+   "home": "FAU",
+   "homeRec": "8-4",
+   "awayColor": "#000E2F",
+   "homeColor": "#003366",
+   "time": "11:00",
+   "tv": "ESPN",
    "tags": [
-    "Rookie",
-    "Short-handed"
+    "Bowl game",
+    "Close line",
+    "Shootout"
    ],
-   "why": "Pro basketball. Atlanta is without Jalen Johnson and CJ McCollum, and rookie Kingston Flemings just set the NBA record for assists by a teenager with 17.",
-   "watch": "Check Jokic's status before tip after his ejection at Portland.",
-   "awayColor": "#C8102E",
-   "homeColor": "#0E2240"
+   "why": "College football: the Boca Raton Bowl. A 2.5-point line and a 65.5 total, and last year these teams played a 48-45 game.",
+   "watch": "FAU quarterback Caden Veltkamp threw for 3,725 yards and 34 touchdowns.",
+   "neutral": true
+  },
+  {
+   "score": 55,
+   "league": "College hoops",
+   "away": "High Point",
+   "awayRec": "",
+   "home": "LSU",
+   "homeRec": "",
+   "awayColor": "#330072",
+   "homeColor": "#461D7C",
+   "time": "20:00",
+   "tv": "SEC Network+",
+   "tags": [
+    "Unbeaten vs. unbeaten"
+   ],
+   "why": "College basketball. Both teams are undefeated, with a combined 24-0 record, and LSU is favored by 8.5.",
+   "watch": "A streaming-only option during football commercials."
   }
  ],
  "skip": [
   {
-   "game": "Grambling State at Duke",
-   "reason": "Big home favorite against a SWAC opponent; likely lopsided."
+   "game": "Clippers at Heat",
+   "reason": "Pro basketball: the Clippers are 5-20, have lost five straight and have four players out, including Bradley Beal."
   },
   {
-   "game": "Jackson State at Oklahoma",
-   "reason": "Same story: a guarantee game that should be over early."
+   "game": "Missouri at Indiana",
+   "reason": "College basketball: unbeaten No. 13 Indiana is a big favorite over a Missouri team on a three-game skid."
   },
   {
-   "game": "Bethune-Cookman at Iowa",
-   "reason": "Another mismatch on a thin college hoops night."
+   "game": "Jazz at Celtics",
+   "reason": "Pro basketball: Utah is 7-21 and without Darryn Peterson; Boston should win easily."
   }
  ],
  "sources": [
   {
-   "title": "Awful Announcing: TV picks for Dec. 17",
-   "url": "https://awfulannouncing.com/viewing-picks/december-17-2026-watch-niners-chargers.html"
+   "title": "CBS Sports: Indiana vs. BYU CFP first-round preview",
+   "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/"
   },
   {
-   "title": "SI: 49ers vs. Chargers odds and injuries",
-   "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
+   "title": "Hoosier State of Mind: Indiana vs. BYU how to watch and odds",
+   "url": "https://hoosierstateofmind.com/no-9-indiana-vs-no-8-byu-how-to-watch-odds-injuries-and-a-score-prediction-01m9tzrwqhet"
   },
   {
-   "title": "Volleyball Directory: NCAA semifinal preview",
-   "url": "https://volleyballdirectory.com/guides/ncaa-volleyball-semifinals-2026-preview/"
+   "title": "Field Level Media: Hurricanes face Avalanche",
+   "url": "https://fieldlevelmedia.com/news/hurricanes-facing-avs-hope-to-avoid-second-losing-streak-of-season/"
   },
   {
-   "title": "ESPN: Volleyball semifinal storylines",
-   "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026"
+   "title": "Hoops Nightly: Lakers at Timberwolves",
+   "url": "https://hoopsnightly.com/games/2026-12-18-lal-at-min"
   },
   {
-   "title": "Sports Mole: Mavericks at 76ers preview",
-   "url": "https://www.sportsmole.co.uk/basketball/philadelphia-76ers/preview/dallas-mavericks-vs-philadelphia-76ers-player-props-injury-report-and-prediction--nba_611349.html"
+   "title": "Sports Mole: NBA previews for Dec. 18",
+   "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--18-december-2026_611431.html"
   },
   {
-   "title": "Last Word on Sports: Stars at Oilers",
-   "url": "https://lastwordonsports.com/hockey/2026/12/17/nhl-predictions-dal-edm-thu/"
+   "title": "Heartland College Sports: Gasparilla Bowl preview",
+   "url": "https://www.heartlandcollegesports.com/2026/12/16/cincinnati-vs-alabama-prediction-odds-gasparilla-bowl-2026/"
   },
   {
-   "title": "Bang the Book: Maple Leafs at Devils",
-   "url": "https://bangthebook.com/toronto-maple-leafs-vs-new-jersey-devils-prediction-2026-12-17/"
+   "title": "SI: UConn vs. FAU Boca Raton Bowl odds",
+   "url": "https://www.si.com/betting/uconn-vs-fau-prediction-odds-and-key-players-for-college-football-boca-raton-bowl-2026"
   },
   {
-   "title": "Athlon: Hawks at Nuggets injury report",
-   "url": "https://athlonsports.com/nba/denver-nuggets/atlanta-hawks-vs-denver-nuggets-injury-report-december-17-2026"
+   "title": "VSiN: High Point vs. LSU",
+   "url": "https://vsin.com/college-basketball/high-point-vs-lsu-basketball-prediction-friday-december-18-2026/"
   }
  ]
 }
