@@ -111,7 +111,8 @@
    "tv": "NBA TV",
    "tags": ["Late game", "Jokic"],
    "why": "Pro basketball. The West-leading Lakers play the second night of a back-to-back in Denver against Nikola Jokic.",
-   "watch": "Check Luka Doncic's status; he is day-to-day with a calf issue."
+   "watch": "Check Luka Doncic's status; he is day-to-day with a calf issue.",
+   "injury": {"text": "Luka Doncic ruled out (calf).", "at": "2026-12-19T15:43:13-05:00"}
   }
  ],
  "skip": [
