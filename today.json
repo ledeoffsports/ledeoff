@@ -1,187 +1,131 @@
 {
- "date": "2026-12-18",
- "dateLabel": "Friday, December 18",
+ "date": "2026-12-19",
+ "dateLabel": "Saturday, December 19",
  "etOffset": "-05:00",
- "updated": "2026-12-18T05:47:05-05:00",
- "headline": "College football playoff night: defending champ Indiana visits BYU in a first-round toss-up",
- "summary": "The College Football Playoff starts tonight in college football, with defending national champion Indiana at unbeaten-at-home BYU and the line near a pick'em. In pro hockey, the NHL-leading Hurricanes visit the Avalanche, and in pro basketball the Lakers and Timberwolves meet again two days after a three-point game.",
+ "updated": "2026-12-19T05:45:46-05:00",
+ "headline": "NFL football: the 11-2 Bears visit the 11-2 Bills in prime time, plus three college football playoff games",
+ "summary": "Saturday's best game is in pro football, where the Bears and Bills, both 11-2, meet in Buffalo with the top of both conferences at stake. College football has three first-round playoff games, led by Texas Tech at Miami at night. In women's college basketball, No. 1 South Carolina gets a rematch with UCLA, which beat the Gamecocks in last season's national title game.",
  "games": [
   {
-   "score": 92,
-   "league": "College football",
-   "away": "Indiana",
+   "score": 94,
+   "league": "NFL",
+   "away": "Bears",
    "awayRec": "11-2",
-   "home": "BYU",
-   "homeRec": "10-2",
-   "awayColor": "#990000",
-   "homeColor": "#002E5D",
-   "time": "20:00",
-   "tv": "ESPN",
-   "tags": [
-    "Playoff",
-    "Defending champ",
-    "Toss-up line"
-   ],
-   "why": "College football: a first-round playoff game. Defending champion Indiana goes on the road to BYU, which is 7-0 at home, with the line flipping between the two teams; the winner plays No. 1 Georgia on New Year's Day.",
-   "watch": "BYU quarterback Bear Bachmeier has a school-record 13 rushing touchdowns and has never lost at home."
+   "home": "Bills",
+   "homeRec": "11-2",
+   "awayColor": "#0B162A",
+   "homeColor": "#00338D",
+   "time": "20:20",
+   "tv": "CBS",
+   "tags": ["Prime time", "Top seeds", "Close line"],
+   "why": "Pro football on Saturday night. Two 11-2 teams meet with Buffalo a 2.5-point favorite; the Bills can clinch their division, and the Bears have won eight straight.",
+   "watch": "Caleb Williams against Josh Allen, with the total near 56 points."
   },
   {
-   "score": 75,
-   "league": "NHL",
-   "away": "Hurricanes",
-   "awayRec": "26-5-3",
-   "home": "Avalanche",
-   "homeRec": "21-9-4",
-   "awayColor": "#CE1126",
-   "homeColor": "#6F263D",
-   "time": "21:00",
-   "tv": "ESPN+",
-   "tags": [
-    "Top team",
-    "First meeting"
-   ],
-   "why": "Pro hockey. Carolina leads the NHL in points and is off to the best start in team history, and Colorado is 10-3-1 even without injured star Nathan MacKinnon.",
-   "watch": "Cale Makar leads Colorado in points; Sebastian Aho has 45 for Carolina."
+   "score": 87,
+   "league": "College football",
+   "away": "Texas Tech",
+   "awayRec": "11-2",
+   "home": "Miami",
+   "homeRec": "10-2",
+   "awayColor": "#CC0000",
+   "homeColor": "#005030",
+   "time": "19:30",
+   "tv": "TNT",
+   "tags": ["Playoff", "Two high-scoring offenses"],
+   "why": "College football: a first-round playoff game. Miami is 7-0 at home and favored by about a touchdown; Texas Tech quarterback Thomas Castellanos plays under a court order after a week-long eligibility fight.",
+   "watch": "Miami quarterback Darian Mensah is a Heisman finalist; the winner plays Utah in the Rose Bowl."
+  },
+  {
+   "score": 80,
+   "league": "College football",
+   "away": "Iowa",
+   "awayRec": "10-2",
+   "home": "Tennessee",
+   "homeRec": "10-2",
+   "awayColor": "#000000",
+   "homeColor": "#E06D00",
+   "time": "12:00",
+   "tv": "ABC/ESPN",
+   "tags": ["Playoff", "Defensive battle"],
+   "why": "College football: a first-round playoff game. Iowa has the nation's best scoring defense and makes its first playoff trip; Tennessee is favored by about 4 and leads the country in sacks.",
+   "watch": "A low-scoring grind; the total is about 37 points."
+  },
+  {
+   "score": 77,
+   "league": "Women's college basketball",
+   "away": "South Carolina",
+   "awayRec": "",
+   "home": "UCLA",
+   "homeRec": "",
+   "awayColor": "#73000A",
+   "homeColor": "#005587",
+   "time": "20:30",
+   "tv": "ESPN",
+   "tags": ["Title game rematch", "No. 1 team"],
+   "why": "Women's college basketball in Las Vegas. No. 1 South Carolina faces No. 10 UCLA, which beat the Gamecocks 79-51 in last season's national championship game.",
+   "watch": "Flip over during Bears-Bills commercials.",
+   "neutral": true
   },
   {
    "score": 71,
-   "league": "NBA",
-   "away": "Lakers",
-   "awayRec": "20-6",
-   "home": "Timberwolves",
-   "homeRec": "20-8",
-   "awayColor": "#552583",
-   "homeColor": "#0C2340",
-   "time": "20:00",
-   "tv": "Local TV / NBA League Pass",
-   "tags": [
-    "Rematch",
-    "Top West teams"
-   ],
-   "why": "Pro basketball. Two of the West's top four teams meet again after the Lakers won 121-118 in Minnesota earlier this week; Anthony Edwards is out for Minnesota.",
-   "watch": "Check Luka Doncic's status before tip; he is questionable with a calf issue."
-  },
-  {
-   "score": 66,
-   "league": "NBA",
-   "away": "Rockets",
-   "awayRec": "20-7",
-   "home": "Grizzlies",
-   "homeRec": "19-9",
-   "awayColor": "#CE1141",
-   "homeColor": "#12173F",
-   "time": "20:00",
-   "tv": "Local TV / NBA League Pass",
-   "tags": [
-    "Winning teams",
-    "West race"
-   ],
-   "why": "Pro basketball. The third- and fifth-place teams in the West, though Memphis is missing five players including rookie Cameron Boozer.",
-   "watch": ""
-  },
-  {
-   "score": 62,
-   "league": "College football",
-   "away": "Cincinnati",
-   "awayRec": "6-6",
-   "home": "Alabama",
-   "homeRec": "9-3",
-   "awayColor": "#E00122",
-   "homeColor": "#9E1B32",
+   "league": "College hoops",
+   "away": "Kentucky",
+   "awayRec": "",
+   "home": "North Carolina",
+   "homeRec": "",
+   "awayColor": "#0033A0",
+   "homeColor": "#13294B",
    "time": "14:30",
-   "tv": "ESPN",
-   "tags": [
-    "Bowl game",
-    "Afternoon"
-   ],
-   "why": "College football: the Gasparilla Bowl in Tampa. No. 13 Alabama just missed the playoff and is favored by about 14, with several players sitting out for the NFL Draft.",
-   "watch": "Good afternoon background game; Cincinnati is led by an interim coach.",
+   "tv": "CBS",
+   "tags": ["Blue bloods", "Close line"],
+   "why": "College basketball at Madison Square Garden. Two famous programs, Kentucky on a four-game win streak, and a 1.5-point line.",
+   "watch": "UNC guard Terrence Brown scores 19.4 points a game.",
    "neutral": true
+  },
+  {
+   "score": 64,
+   "league": "College football",
+   "away": "Boise State",
+   "awayRec": "11-2",
+   "home": "Texas",
+   "homeRec": "10-3",
+   "awayColor": "#0033A0",
+   "homeColor": "#BF5700",
+   "time": "15:30",
+   "tv": "TNT",
+   "tags": ["Playoff", "Arch Manning"],
+   "why": "College football: a first-round playoff game. Texas is favored by about 17 over Boise State, which scores 38 points a game.",
+   "watch": "Worth it if Boise State keeps it close into the second half."
   },
   {
    "score": 60,
-   "league": "College football",
-   "away": "UConn",
-   "awayRec": "7-5",
-   "home": "FAU",
-   "homeRec": "8-4",
-   "awayColor": "#000E2F",
-   "homeColor": "#003366",
-   "time": "11:00",
-   "tv": "ESPN",
-   "tags": [
-    "Bowl game",
-    "Close line",
-    "Shootout"
-   ],
-   "why": "College football: the Boca Raton Bowl. A 2.5-point line and a 65.5 total, and last year these teams played a 48-45 game.",
-   "watch": "FAU quarterback Caden Veltkamp threw for 3,725 yards and 34 touchdowns.",
-   "neutral": true
-  },
-  {
-   "score": 55,
-   "league": "College hoops",
-   "away": "High Point",
-   "awayRec": "",
-   "home": "LSU",
-   "homeRec": "",
-   "awayColor": "#330072",
-   "homeColor": "#461D7C",
-   "time": "20:00",
-   "tv": "SEC Network+",
-   "tags": [
-    "Unbeaten vs. unbeaten"
-   ],
-   "why": "College basketball. Both teams are undefeated, with a combined 24-0 record, and LSU is favored by 8.5.",
-   "watch": "A streaming-only option during football commercials."
+   "league": "NBA",
+   "away": "Lakers",
+   "awayRec": "21-6",
+   "home": "Nuggets",
+   "homeRec": "14-11",
+   "awayColor": "#552583",
+   "homeColor": "#0E2240",
+   "time": "21:00",
+   "tv": "NBA TV",
+   "tags": ["Late game", "Jokic"],
+   "why": "Pro basketball. The West-leading Lakers play the second night of a back-to-back in Denver against Nikola Jokic.",
+   "watch": "Check Luka Doncic's status; he is day-to-day with a calf issue."
   }
  ],
  "skip": [
-  {
-   "game": "Clippers at Heat",
-   "reason": "Pro basketball: the Clippers are 5-20, have lost five straight and have four players out, including Bradley Beal."
-  },
-  {
-   "game": "Missouri at Indiana",
-   "reason": "College basketball: unbeaten No. 13 Indiana is a big favorite over a Missouri team on a three-game skid."
-  },
-  {
-   "game": "Jazz at Celtics",
-   "reason": "Pro basketball: Utah is 7-21 and without Darryn Peterson; Boston should win easily."
-  }
+  {"game": "Seahawks at Eagles", "reason": "Pro football: the 4-9 Eagles were shut out last week, and Seattle is favored by about 9.5."},
+  {"game": "Magic at Hawks", "reason": "Pro basketball: Orlando is without Paolo Banchero and Franz Wagner and is on the second night of a back-to-back."}
  ],
  "sources": [
-  {
-   "title": "CBS Sports: Indiana vs. BYU CFP first-round preview",
-   "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/"
-  },
-  {
-   "title": "Hoosier State of Mind: Indiana vs. BYU how to watch and odds",
-   "url": "https://hoosierstateofmind.com/no-9-indiana-vs-no-8-byu-how-to-watch-odds-injuries-and-a-score-prediction-01m9tzrwqhet"
-  },
-  {
-   "title": "Field Level Media: Hurricanes face Avalanche",
-   "url": "https://fieldlevelmedia.com/news/hurricanes-facing-avs-hope-to-avoid-second-losing-streak-of-season/"
-  },
-  {
-   "title": "Hoops Nightly: Lakers at Timberwolves",
-   "url": "https://hoopsnightly.com/games/2026-12-18-lal-at-min"
-  },
-  {
-   "title": "Sports Mole: NBA previews for Dec. 18",
-   "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--18-december-2026_611431.html"
-  },
-  {
-   "title": "Heartland College Sports: Gasparilla Bowl preview",
-   "url": "https://www.heartlandcollegesports.com/2026/12/16/cincinnati-vs-alabama-prediction-odds-gasparilla-bowl-2026/"
-  },
-  {
-   "title": "SI: UConn vs. FAU Boca Raton Bowl odds",
-   "url": "https://www.si.com/betting/uconn-vs-fau-prediction-odds-and-key-players-for-college-football-boca-raton-bowl-2026"
-  },
-  {
-   "title": "VSiN: High Point vs. LSU",
-   "url": "https://vsin.com/college-basketball/high-point-vs-lsu-basketball-prediction-friday-december-18-2026/"
-  }
+  {"title": "SI: Bears vs. Bills odds, spread and injuries", "url": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0"},
+  {"title": "Covers: Bears vs. Bills prediction", "url": "https://www.covers.com/nfl/bears-vs-bills-prediction-picks-odds-dec-19-2026"},
+  {"title": "FOX Sports: CFP first-round odds", "url": "https://www.foxsports.com/stories/college-football/2026-27-cfp-first-round-odds-lines-spreads-what-know-all-4-games"},
+  {"title": "NBC Sports: How to watch Texas Tech vs. Miami", "url": "https://www.nbcsports.com/college-football/news/how-to-watch-texas-tech-vs-miami-tv-info-kickoff-time-preview-storylines-for-2026-27-cfp-first-round"},
+  {"title": "Yahoo Sports: CFP Saturday preview", "url": "https://sports.yahoo.com/college-football/articles/college-football-playoff-saturday-preview-051805516.html"},
+  {"title": "South Carolina Athletics: Gamecocks set for Las Vegas", "url": "https://gamecocksonline.com/news/2026/12/18/gamecocks-set-for-high-powered-weekend-in-las-vegas/"},
+  {"title": "CBS Sports: Kentucky vs. North Carolina preview", "url": "https://www.cbssports.com/college-basketball/news/kentucky-north-carolina-prediction-pick-odds-spread/"},
+  {"title": "SI: Seahawks vs. Eagles odds and injuries", "url": "https://www.si.com/betting/seahawks-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9twep0r9t"}
  ]
 }
