@@ -19,7 +19,8 @@
    "tv": "NBC, Peacock",
    "tags": ["Cooper Flagg", "Close line", "Late night"],
    "why": "Pro basketball late on NBC. Cooper Flagg, who just turned 20, is averaging 26.6 points and scored 48 in a recent game, and Dallas is only a 3.5-point favorite at Golden State, which is 10-2 at home.",
-   "watch": "Steph Curry is questionable with an elbow injury and needs 10 points to reach 27,000 for his career; Kyrie Irving is out for Dallas."
+   "watch": "Steph Curry is questionable with an elbow injury and needs 10 points to reach 27,000 for his career; Kyrie Irving is out for Dallas.",
+   "injury": {"text": "Stephen Curry (elbow) and Draymond Green (abdomen) ruled out.", "at": "2026-12-22T15:43:22-05:00"}
   },
   {
    "score": 63,
