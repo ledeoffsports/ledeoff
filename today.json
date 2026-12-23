@@ -34,7 +34,8 @@
    "tv": "Prime Video",
    "tags": ["Two winning teams", "National TV"],
    "why": "Pro basketball on Prime Video. Two winning teams meet, with 21-8 Houston favored by 6.5 in Philadelphia.",
-   "watch": "Joel Embiid is out with an ankle sprain, so watch how the 76ers handle Alperen Sengun inside."
+   "watch": "Joel Embiid is out with an ankle sprain, so watch how the 76ers handle Alperen Sengun inside.",
+   "injury": {"text": "LeBron James ruled out (back).", "at": "2026-12-23T15:43:20-05:00"}
   },
   {
    "score": 63,
@@ -49,7 +50,8 @@
    "tv": "FS1",
    "tags": ["No. 14 on the road", "Rivalry", "Big East"],
    "why": "Men's college basketball on FS1. No. 14 St. John's plays its first Big East road game at a surprising 12-1 Seton Hall team that allows just 61 points a game.",
-   "watch": "The all-time series is tied 40-40. Expect a low-scoring, physical game between two top-20 defenses."
+   "watch": "The all-time series is tied 40-40. Expect a low-scoring, physical game between two top-20 defenses.",
+   "injury": {"text": "St. John's guard Ian Jackson ruled out (bone bruise).", "at": "2026-12-23T15:43:20-05:00"}
   },
   {
    "score": 56,
