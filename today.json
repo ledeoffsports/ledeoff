@@ -35,7 +35,8 @@
    "tv": "Prime Video",
    "tags": ["Christmas Eve", "Prime time", "Backup QB"],
    "why": "Pro football on Christmas Eve night. Two losing teams meet, with Houston favored by about a touchdown in Philadelphia.",
-   "watch": "Jalen Hurts is on injured reserve, so Tanner McKee starts for the Eagles. Saquon Barkley is questionable with a neck injury."
+   "watch": "Jalen Hurts is on injured reserve, so Tanner McKee starts for the Eagles. Saquon Barkley is questionable with a neck injury.",
+   "injury": {"text": "Saquon Barkley ruled out (neck), placed on injured reserve.", "at": "2026-12-24T15:51:00-05:00"}
   },
   {
    "score": 47,
