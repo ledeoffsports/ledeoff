@@ -1,71 +1,187 @@
 {
- "date": "2026-12-24",
- "dateLabel": "Thursday, December 24",
+ "date": "2026-12-25",
+ "dateLabel": "Friday, December 25",
  "etOffset": "-05:00",
- "updated": "2026-12-24T05:49:43-05:00",
- "headline": "A light Christmas Eve: college football's Hawaii Bowl and a Texans-Eagles NFL game top a short list",
- "summary": "Christmas Eve is a quiet night, with only three games worth listing and no NBA or NHL action. The best bet is college football's Hawaii Bowl, where 8-4 UNLV is a slim favorite over San Diego State. NFL football follows on Prime Video with Houston at a 4-10 Philadelphia team playing without Jalen Hurts, and college football's New Mexico Bowl, a near pick'em, fills the afternoon.",
+ "updated": "2026-12-25T05:45:31-05:00",
+ "headline": "Christmas feast: NFL football's Bills at Broncos, with the AFC's top seed at stake, leads 8 big games",
+ "summary": "Christmas Day is packed with three NFL football games and five NBA basketball games. The best is NFL football's Bills at Broncos, two 11-plus-win teams fighting for the AFC's No. 1 seed. NFL football's Packers at Bears opens the day, and NBA basketball's Spurs at Knicks is a rematch of last season's NBA Finals.",
  "games": [
   {
-   "score": 56,
-   "league": "College football",
-   "away": "San Diego State",
-   "awayRec": "6-7",
-   "home": "UNLV",
-   "homeRec": "8-4",
-   "awayColor": "#A6192E",
-   "homeColor": "#CF0A2C",
-   "time": "19:00",
-   "tv": "ESPN",
-   "tags": ["Bowl game", "Close line", "Old rivals"],
-   "why": "College football: the Hawaii Bowl in Honolulu. Former Mountain West rivals meet, and UNLV is only a 2.5-point favorite.",
-   "watch": "UNLV quarterback Jackson Arnold, a dual threat, made the trip and is expected to start after being in doubt.",
-   "neutral": true
-  },
-  {
-   "score": 52,
+   "score": 91,
    "league": "NFL",
-   "away": "Texans",
-   "awayRec": "5-9",
-   "home": "Eagles",
-   "homeRec": "4-10",
-   "awayColor": "#03202F",
-   "homeColor": "#004C54",
-   "time": "20:15",
-   "tv": "Prime Video",
-   "tags": ["Christmas Eve", "Prime time", "Backup QB"],
-   "why": "Pro football on Christmas Eve night. Two losing teams meet, with Houston favored by about a touchdown in Philadelphia.",
-   "watch": "Jalen Hurts is on injured reserve, so Tanner McKee starts for the Eagles. Saquon Barkley is questionable with a neck injury.",
-   "injury": {"text": "Saquon Barkley ruled out (neck), placed on injured reserve.", "at": "2026-12-24T15:51:00-05:00"}
+   "away": "Bills",
+   "awayRec": "12-2",
+   "home": "Broncos",
+   "homeRec": "11-3",
+   "awayColor": "#00338D",
+   "homeColor": "#D9480F",
+   "time": "16:30",
+   "tv": "Netflix",
+   "tags": [
+    "AFC No. 1 seed",
+    "Playoff rematch",
+    "Close line"
+   ],
+   "why": "Pro football on Christmas afternoon. The two best teams in the AFC meet with the conference's top seed and only first-round bye likely riding on it, and Buffalo is favored by about a field goal.",
+   "watch": "A rematch of last season's playoff game that Denver won 33-30 in overtime. Josh Allen against Bo Nix."
   },
   {
-   "score": 47,
-   "league": "College football",
-   "away": "Wyoming",
-   "awayRec": "7-5",
-   "home": "Tulane",
-   "homeRec": "6-6",
-   "awayColor": "#492F24",
-   "homeColor": "#006747",
+   "score": 84,
+   "league": "NFL",
+   "away": "Packers",
+   "awayRec": "8-6",
+   "home": "Bears",
+   "homeRec": "11-3",
+   "awayColor": "#203731",
+   "homeColor": "#0B162A",
+   "time": "13:00",
+   "tv": "Netflix",
+   "tags": [
+    "Oldest rivalry",
+    "Division race",
+    "Wild-card push"
+   ],
+   "why": "Pro football's oldest rivalry opens Christmas Day. Chicago is chasing the NFC North title, and Green Bay needs a win to stay in the wild-card race.",
+   "watch": "Chicago is favored by about 4. Packers running back Josh Jacobs is questionable."
+  },
+  {
+   "score": 80,
+   "league": "NFL",
+   "away": "Rams",
+   "awayRec": "8-6",
+   "home": "Seahawks",
+   "homeRec": "9-5",
+   "awayColor": "#003594",
+   "homeColor": "#002244",
+   "time": "20:15",
+   "tv": "FOX",
+   "tags": [
+    "Prime time",
+    "Wild-card fight",
+    "Rematch"
+   ],
+   "why": "Pro football in prime time on Christmas night. These division rivals are fighting for the NFC's final wild-card spot, a year after Seattle beat the Rams in the NFC Championship Game.",
+   "watch": "Sam Darnold has 7 touchdown passes and no interceptions in Seattle's three-game win streak. The Rams are without receivers Davante Adams and Puka Nacua."
+  },
+  {
+   "score": 76,
+   "league": "NBA",
+   "away": "Spurs",
+   "awayRec": "26-6",
+   "home": "Knicks",
+   "homeRec": "15-15",
+   "awayColor": "#000000",
+   "homeColor": "#006BB6",
+   "time": "12:00",
+   "tv": "ABC, ESPN",
+   "tags": [
+    "Finals rematch",
+    "Best record",
+    "Wembanyama"
+   ],
+   "why": "Pro basketball: a rematch of last season's NBA Finals at Madison Square Garden. San Antonio has the league's best record, while New York has slipped to .500.",
+   "watch": "Victor Wembanyama leads the Spurs, who are missing De'Aaron Fox. Kids can watch the animated version on ESPN2."
+  },
+  {
+   "score": 74,
+   "league": "NBA",
+   "away": "Heat",
+   "awayRec": "20-10",
+   "home": "Celtics",
+   "homeRec": "22-8",
+   "awayColor": "#98002E",
+   "homeColor": "#007A33",
    "time": "14:30",
-   "tv": "ESPN",
-   "tags": ["Bowl game", "Pick'em", "Afternoon"],
-   "why": "College football: the New Mexico Bowl in Albuquerque. Wyoming is a 1-point favorite over a Tulane team that made the College Football Playoff a year ago.",
-   "watch": "It is the first meeting between the two schools. Wyoming expects quarterback Tyler Hughes back from injury.",
-   "neutral": true
+   "tv": "ABC, ESPN",
+   "tags": [
+    "Top-tier East",
+    "Giannis",
+    "Rivals"
+   ],
+   "why": "Pro basketball. Two of the East's best teams meet, with Giannis Antetokounmpo leading Miami into Boston, where the Celtics are 12-2.",
+   "watch": "Boston is favored by about 6."
+  },
+  {
+   "score": 72,
+   "league": "NBA",
+   "away": "76ers",
+   "awayRec": "19-11",
+   "home": "Lakers",
+   "homeRec": "23-7",
+   "awayColor": "#006BB6",
+   "homeColor": "#552583",
+   "time": "17:00",
+   "tv": "ABC, ESPN",
+   "tags": [
+    "LeBron's return",
+    "Stars missing",
+    "Christmas classic"
+   ],
+   "why": "Pro basketball. LeBron James returns to Los Angeles with Philadelphia to face the Lakers, who have the league's second-best record.",
+   "watch": "Luka Doncic (quad) and Joel Embiid (ankle) are out. LeBron is listed as probable after resting his back."
+  },
+  {
+   "score": 61,
+   "league": "NBA",
+   "away": "Nuggets",
+   "awayRec": "16-12",
+   "home": "Warriors",
+   "homeRec": "15-15",
+   "awayColor": "#0E2240",
+   "homeColor": "#1D428A",
+   "time": "22:30",
+   "tv": "ABC, ESPN",
+   "tags": [
+    "Late night",
+    "Jokic",
+    "Shootout"
+   ],
+   "why": "Pro basketball to close the night. Nikola Jokic and Denver are slight favorites, and Golden State scored 142 points against them earlier this season.",
+   "watch": "Golden State is without Jimmy Butler III and Kristaps Porzingis."
   }
  ],
  "skip": [
-  {"game": "NBA basketball", "reason": "Pro basketball is off for Christmas Eve. Save your energy for its Christmas Day games tomorrow."},
-  {"game": "NHL hockey", "reason": "Pro hockey is on its holiday break, so there are no games tonight."}
+  {
+   "game": "Thunder at Timberwolves (NBA basketball)",
+   "reason": "Pro basketball: Oklahoma City is 16-14 and missing six players, and Minnesota is without Anthony Edwards. Watch the NFL night game instead."
+  },
+  {
+   "game": "NHL hockey",
+   "reason": "Pro hockey is on its holiday break, so there are no games today."
+  }
  ],
  "sources": [
-  {"title": "Where's It On: Christmas Eve sports on TV", "url": "https://wheresiton.com/holidays/christmas-eve/on-tv"},
-  {"title": "VSiN: San Diego State vs. UNLV, Hawaii Bowl", "url": "https://vsin.com/college-football/san-diego-state-vs-unlv-prediction-hawaii-bowl-december-24-2026/"},
-  {"title": "SI: Texans vs. Eagles odds, injuries and trends", "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"},
-  {"title": "Covers: Texans vs. Eagles prediction", "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-dec-24-2026"},
-  {"title": "Yahoo Sports: Christmas Eve Thursday Night Football", "url": "https://sports.yahoo.com/nfl/articles/plays-thursday-night-football-tonight-051002250.html"},
-  {"title": "VSiN: Wyoming vs. Tulane, New Mexico Bowl", "url": "https://vsin.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-december-24-2026/"},
-  {"title": "Wyoming Athletics: Wyoming to play Tulane in New Mexico Bowl", "url": "https://gowyo.com/news/2026/12/6/football-wyoming-to-play-tulane-in-2026-isleta-new-mexico-bowl"}
+  {
+   "title": "ExpertPicks: Christmas sports schedule 2026",
+   "url": "https://www.expertpicks.com/en/features/christmas-sports-schedule-2026-every-game-time-tv-channel-20261217-0015/"
+  },
+  {
+   "title": "FOX Sports: 2026 NFL Christmas odds",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games"
+  },
+  {
+   "title": "SI: Packers vs. Bears odds and injuries",
+   "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+  },
+  {
+   "title": "Yahoo Sports: Bills and Broncos with the AFC's No. 1 seed on the line",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-christmas-day-preview-bills-and-broncos-face-off-with-afcs-no-1-seed-likely-on-the-line-205636995.html"
+  },
+  {
+   "title": "News Tribune: Rams, Seahawks vie for big present",
+   "url": "https://www.newstribune.com/news/2026/dec/25/rams-seahawks-vie-for-big-present-in-christmas-get-together/"
+  },
+  {
+   "title": "Predictem: NBA Christmas Day 2026 primer",
+   "url": "https://www.predictem.com/nba/nba-christmas-day-2026-primer-all-5-games-early-bets/"
+  },
+  {
+   "title": "ESPN: NBA on Christmas Day 2026 schedule",
+   "url": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch"
+  },
+  {
+   "title": "Yahoo Sports: Luka Doncic ruled out for Christmas",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-ruled-out-for-lakers-christmas-game-vs-lebron-james-and-sixers-011408362.html"
+  }
  ]
 }
