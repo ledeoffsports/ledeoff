@@ -2,29 +2,182 @@
  "date": "2026-12-27",
  "dateLabel": "Sunday, December 27",
  "etOffset": "-05:00",
- "updated": "2026-12-27T05:46:00-05:00",
+ "updated": "2026-12-27T05:52:00-05:00",
  "headline": "Sunday NFL football: the 13-1 49ers visit the Chiefs in a Super Bowl rematch at 4:25 PM ET on CBS",
  "summary": "NFL football leads a Sunday with no college bowl games. The best is the 49ers, winners of seven straight, at the Chiefs, who need a win to keep their playoff hopes healthy, and tonight's NFL football game has Trevor Lawrence back for the Jaguars at Dallas. In NBA basketball, the 23-8 Lakers host the 21-11 Grizzlies, though Luka Doncic is doubtful.",
  "games": [
-  {"score": 84, "league": "NFL", "away": "49ers", "awayRec": "13-1", "home": "Chiefs", "homeRec": "9-5", "awayColor": "#AA0000", "homeColor": "#C8102E", "time": "16:25", "tv": "CBS", "tags": ["Super Bowl rematch", "Best team in the NFL", "Close line"], "why": "Pro football. San Francisco has won seven straight and is chasing the NFC's top seed, while Kansas City has lost three of its last four and needs wins to stay in the playoff race.", "watch": "San Francisco is favored by about 3. Tight end George Kittle has caught a touchdown in five straight games."},
-  {"score": 72, "league": "NFL", "away": "Jaguars", "awayRec": "10-4", "home": "Cowboys", "homeRec": "5-9", "awayColor": "#006778", "homeColor": "#003594", "time": "20:20", "tv": "NBC", "tags": ["Sunday night", "Lawrence returns", "AFC seeding"], "why": "Pro football on Sunday night. Jacksonville has already won its division and is playing for the AFC's No. 2 seed, with quarterback Trevor Lawrence back from a concussion.", "watch": "Jacksonville is favored by 3.5. Dallas scores a lot but has allowed 30 or more points in five straight games, so expect points."},
-  {"score": 67, "league": "NBA", "away": "Grizzlies", "awayRec": "21-11", "home": "Lakers", "homeRec": "23-8", "awayColor": "#12173F", "homeColor": "#552583", "time": "21:00", "tv": "NBA TV", "tags": ["Two winning teams", "National TV", "Late game"], "why": "Pro basketball between two of the West's better teams. The Lakers try to snap their first two-game losing streak of the season against a Memphis team that has won two straight.", "watch": "Luka Doncic is doubtful with a thigh bruise. Starts after the NFL game is well underway, so flip over at halftime."},
-  {"score": 61, "league": "NFL", "away": "Browns", "awayRec": "8-6", "home": "Ravens", "homeRec": "4-9-1", "awayColor": "#311D00", "homeColor": "#241773", "time": "13:00", "tv": "CBS (regional)", "tags": ["Division rivalry", "Playoff push"], "why": "Pro football. Cleveland is fighting for an AFC playoff spot and visits a division rival that is out of the race but favored at home.", "watch": "Baltimore is favored by 2.5. Check your local CBS listing, since it shares the 1 PM window."},
-  {"score": 58, "league": "NHL", "away": "Avalanche", "awayRec": "22-9-5", "home": "Ducks", "homeRec": "18-18-3", "awayColor": "#6F263D", "homeColor": "#CF4520", "time": "20:00", "tv": "ESPN+", "tags": ["Goal scorers", "High scoring"], "why": "Pro hockey. Colorado, one of the NHL's best teams, visits Anaheim, where Cutter Gauthier has scored 31 goals in 38 games.", "watch": "Most games for both teams have gone over 6.5 total goals."},
-  {"score": 54, "league": "NFL", "away": "Patriots", "awayRec": "8-6", "home": "Jets", "homeRec": "5-9", "awayColor": "#002244", "homeColor": "#125740", "time": "13:00", "tv": "CBS (regional)", "tags": ["Division rivalry", "Playoff push"], "why": "Pro football. New England is trying to lock down an AFC playoff spot, but quarterback Drake Maye is out, and the Jets are slight favorites.", "watch": "Plays at the same time as Browns at Ravens; your CBS station will show one of them."}
+  {
+   "score": 84,
+   "league": "NFL",
+   "away": "49ers",
+   "awayRec": "13-1",
+   "home": "Chiefs",
+   "homeRec": "9-5",
+   "awayColor": "#AA0000",
+   "homeColor": "#C8102E",
+   "time": "16:25",
+   "tv": "CBS",
+   "tags": [
+    "Super Bowl rematch",
+    "Best team in the NFL",
+    "Close line"
+   ],
+   "why": "Pro football. San Francisco has won seven straight and is chasing the NFC's top seed, while Kansas City has lost three of its last four and needs wins to stay in the playoff race.",
+   "watch": "San Francisco is favored by about 3. Tight end George Kittle has caught a touchdown in five straight games."
+  },
+  {
+   "score": 72,
+   "league": "NFL",
+   "away": "Jaguars",
+   "awayRec": "10-4",
+   "home": "Cowboys",
+   "homeRec": "5-9",
+   "awayColor": "#006778",
+   "homeColor": "#003594",
+   "time": "20:20",
+   "tv": "NBC",
+   "tags": [
+    "Sunday night",
+    "Lawrence returns",
+    "AFC seeding"
+   ],
+   "why": "Pro football on Sunday night. Jacksonville has already won its division and is playing for the AFC's No. 2 seed, with quarterback Trevor Lawrence back from a concussion.",
+   "watch": "Jacksonville is favored by 3.5. Dallas scores a lot but has allowed 30 or more points in five straight games, so expect points."
+  },
+  {
+   "score": 67,
+   "league": "NBA",
+   "away": "Grizzlies",
+   "awayRec": "21-11",
+   "home": "Lakers",
+   "homeRec": "23-8",
+   "awayColor": "#12173F",
+   "homeColor": "#552583",
+   "time": "21:00",
+   "tv": "NBA TV",
+   "tags": [
+    "Two winning teams",
+    "National TV",
+    "Late game"
+   ],
+   "why": "Pro basketball between two of the West's better teams. The Lakers try to snap their first two-game losing streak of the season against a Memphis team that has won two straight.",
+   "watch": "Luka Doncic is doubtful with a thigh bruise. Starts after the NFL game is well underway, so flip over at halftime."
+  },
+  {
+   "score": 64,
+   "league": "NFL",
+   "away": "Panthers",
+   "awayRec": "8-6",
+   "home": "Steelers",
+   "homeRec": "8-5-1",
+   "awayColor": "#0072B1",
+   "homeColor": "#101820",
+   "time": "13:00",
+   "tv": "FOX (regional)",
+   "tags": [
+    "Playoff race",
+    "Two winning teams"
+   ],
+   "why": "Pro football between two playoff contenders with winning records, the best of the 1 PM games.",
+   "watch": "Pittsburgh quarterback Mason Rudolph is out with a hamstring injury. Check your local FOX listing."
+  },
+  {
+   "score": 61,
+   "league": "NFL",
+   "away": "Browns",
+   "awayRec": "8-6",
+   "home": "Ravens",
+   "homeRec": "4-9-1",
+   "awayColor": "#311D00",
+   "homeColor": "#241773",
+   "time": "13:00",
+   "tv": "CBS (regional)",
+   "tags": [
+    "Division rivalry",
+    "Playoff push"
+   ],
+   "why": "Pro football. Cleveland is fighting for an AFC playoff spot and visits a division rival that is out of the race but favored at home.",
+   "watch": "Baltimore is favored by 2.5. Check your local CBS listing, since it shares the 1 PM window."
+  },
+  {
+   "score": 58,
+   "league": "NHL",
+   "away": "Avalanche",
+   "awayRec": "22-9-5",
+   "home": "Ducks",
+   "homeRec": "18-18-3",
+   "awayColor": "#6F263D",
+   "homeColor": "#CF4520",
+   "time": "20:00",
+   "tv": "ESPN+",
+   "tags": [
+    "Goal scorers",
+    "High scoring"
+   ],
+   "why": "Pro hockey. Colorado, one of the NHL's best teams, visits Anaheim, where Cutter Gauthier has scored 31 goals in 38 games.",
+   "watch": "Most games for both teams have gone over 6.5 total goals."
+  },
+  {
+   "score": 54,
+   "league": "NFL",
+   "away": "Patriots",
+   "awayRec": "8-6",
+   "home": "Jets",
+   "homeRec": "5-9",
+   "awayColor": "#002244",
+   "homeColor": "#125740",
+   "time": "13:00",
+   "tv": "CBS (regional)",
+   "tags": [
+    "Division rivalry",
+    "Playoff push"
+   ],
+   "why": "Pro football. New England is trying to lock down an AFC playoff spot, but quarterback Drake Maye is out, and the Jets are slight favorites.",
+   "watch": "Plays at the same time as Browns at Ravens; your CBS station will show one of them."
+  }
  ],
  "skip": [
-  {"game": "Thunder at Rockets", "reason": "NBA basketball without the stars: Oklahoma City is sitting Shai Gilgeous-Alexander, Isaiah Hartenstein, Alex Caruso and others, and Houston is a heavy favorite."},
-  {"game": "Timberwolves at Warriors", "reason": "NBA basketball missing too many names: Anthony Edwards and Jimmy Butler are out, and Stephen Curry is day-to-day."}
+  {
+   "game": "Thunder at Rockets",
+   "reason": "NBA basketball without the stars: Oklahoma City is sitting Shai Gilgeous-Alexander, Isaiah Hartenstein, Alex Caruso and others, and Houston is a heavy favorite."
+  },
+  {
+   "game": "Timberwolves at Warriors",
+   "reason": "NBA basketball missing too many names: Anthony Edwards and Jimmy Butler are out, and Stephen Curry is day-to-day."
+  }
  ],
  "sources": [
-  {"title": "Covers: 49ers vs. Chiefs", "url": "https://www.covers.com/nfl/49ers-vs-chiefs-prediction-picks-odds-dec-27-2026"},
-  {"title": "SI: 49ers vs. Chiefs odds and injuries", "url": "https://www.si.com/betting/49ers-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"},
-  {"title": "FOX Sports: Lawrence set to return as Jaguars visit Cowboys", "url": "https://www.foxsports.com/articles/nfl/trevor-lawrence-is-set-to-return-as-jaguars-play-rare-sunday-night-road-game-at-cowboys"},
-  {"title": "SI: Lakers reveal Luka Doncic's status for Grizzlies game", "url": "https://www.si.com/nba/lakers/onsi/lakers-reveal-luka-doncic-injury-status-for-grizzlies-game"},
-  {"title": "SI: Browns vs. Ravens", "url": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"},
-  {"title": "SI: Patriots vs. Jets", "url": "https://www.si.com/betting/patriots-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"},
-  {"title": "Bleacher Nation: Avalanche vs. Ducks", "url": "https://www.bleachernation.com/picks/2026/12/27/avalanche-vs-ducks-nhl-best-bets-odds-prediction-and-pick-dec-27/"},
-  {"title": "StatChasers: Timberwolves vs. Warriors", "url": "https://statchasers.com/nba/golden-state-warriors-vs-minnesota-timberwolves/2026-12-27/"}
+  {
+   "title": "Covers: 49ers vs. Chiefs",
+   "url": "https://www.covers.com/nfl/49ers-vs-chiefs-prediction-picks-odds-dec-27-2026"
+  },
+  {
+   "title": "SI: 49ers vs. Chiefs odds and injuries",
+   "url": "https://www.si.com/betting/49ers-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
+  },
+  {
+   "title": "FOX Sports: Lawrence set to return as Jaguars visit Cowboys",
+   "url": "https://www.foxsports.com/articles/nfl/trevor-lawrence-is-set-to-return-as-jaguars-play-rare-sunday-night-road-game-at-cowboys"
+  },
+  {
+   "title": "SI: Lakers reveal Luka Doncic's status for Grizzlies game",
+   "url": "https://www.si.com/nba/lakers/onsi/lakers-reveal-luka-doncic-injury-status-for-grizzlies-game"
+  },
+  {
+   "title": "SI: Browns vs. Ravens",
+   "url": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
+  },
+  {
+   "title": "Steelers Depot: Steelers vs. Panthers game info and injuries",
+   "url": "https://steelersdepot.com/2026/12/steelers-vs-panthers-2026-week-sixteen-game-time-line-weather-injuries-tv-radio-schedule/"
+  },
+  {
+   "title": "Bleacher Nation: Avalanche vs. Ducks",
+   "url": "https://www.bleachernation.com/picks/2026/12/27/avalanche-vs-ducks-nhl-best-bets-odds-prediction-and-pick-dec-27/"
+  },
+  {
+   "title": "StatChasers: Timberwolves vs. Warriors",
+   "url": "https://statchasers.com/nba/golden-state-warriors-vs-minnesota-timberwolves/2026-12-27/"
+  }
  ]
 }
