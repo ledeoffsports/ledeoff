@@ -1,184 +1,122 @@
 {
- "date": "2026-12-27",
- "dateLabel": "Sunday, December 27",
+ "date": "2026-12-28",
+ "dateLabel": "Monday, December 28",
  "etOffset": "-05:00",
- "updated": "2026-12-27T05:52:00-05:00",
- "headline": "Sunday NFL football: the 13-1 49ers visit the Chiefs in a Super Bowl rematch at 4:25 PM ET on CBS",
- "summary": "NFL football leads a Sunday with no college bowl games. The best is the 49ers, winners of seven straight, at the Chiefs, who need a win to keep their playoff hopes healthy, and tonight's NFL football game has Trevor Lawrence back for the Jaguars at Dallas. In NBA basketball, the 23-8 Lakers host the 21-11 Grizzlies, though Luka Doncic is doubtful.",
+ "updated": "2026-12-28T05:58:00-05:00",
+ "headline": "Monday Night Football: the 11-3 Lions host the 8-5-1 Giants at 8:15 PM ET on ESPN and ABC",
+ "summary": "NFL football leads the night, with two playoff teams meeting in Detroit, though Lions receiver Amon-Ra St. Brown is fighting through a broken rib. Earlier, Arizona plays Duke in college football's Holiday Bowl, and in NBA basketball the Celtics put a 12-game winning streak on the line against the Cavaliers. In NHL hockey, Connor McDavid brings a 16-game point streak to Washington.",
  "games": [
   {
-   "score": 84,
+   "score": 80,
    "league": "NFL",
-   "away": "49ers",
-   "awayRec": "13-1",
-   "home": "Chiefs",
-   "homeRec": "9-5",
-   "awayColor": "#AA0000",
-   "homeColor": "#C8102E",
-   "time": "16:25",
-   "tv": "CBS",
-   "tags": [
-    "Super Bowl rematch",
-    "Best team in the NFL",
-    "Close line"
-   ],
-   "why": "Pro football. San Francisco has won seven straight and is chasing the NFC's top seed, while Kansas City has lost three of its last four and needs wins to stay in the playoff race.",
-   "watch": "San Francisco is favored by about 3. Tight end George Kittle has caught a touchdown in five straight games.",
-   "injury": {"text": "49ers wide receivers Mike Evans (Achilles) and Deebo Samuel (shoulder) ruled out.", "at": "2026-12-27T15:50:00-05:00"}
+   "away": "Giants",
+   "awayRec": "8-5-1",
+   "home": "Lions",
+   "homeRec": "11-3",
+   "awayColor": "#0B2265",
+   "homeColor": "#0076B6",
+   "time": "20:15",
+   "tv": "ESPN/ABC",
+   "tags": ["Monday night", "Playoff teams", "NFC race"],
+   "why": "Pro football on Monday night. Detroit is tied with Chicago for the NFC North lead and still has a shot at the NFC's top seed, while New York is in strong position to win the NFC East.",
+   "watch": "Detroit is favored by 5.5. Watch whether Amon-Ra St. Brown plays through his broken rib, and how Giants receiver Malik Nabers fares against the Lions secondary."
   },
   {
-   "score": 72,
-   "league": "NFL",
-   "away": "Jaguars",
-   "awayRec": "10-4",
-   "home": "Cowboys",
-   "homeRec": "5-9",
-   "awayColor": "#006778",
-   "homeColor": "#003594",
-   "time": "20:20",
-   "tv": "NBC",
-   "tags": [
-    "Sunday night",
-    "Lawrence returns",
-    "AFC seeding"
-   ],
-   "why": "Pro football on Sunday night. Jacksonville has already won its division and is playing for the AFC's No. 2 seed, with quarterback Trevor Lawrence back from a concussion.",
-   "watch": "Jacksonville is favored by 3.5. Dallas scores a lot but has allowed 30 or more points in five straight games, so expect points."
-  },
-  {
-   "score": 67,
-   "league": "NBA",
-   "away": "Grizzlies",
-   "awayRec": "21-11",
-   "home": "Lakers",
-   "homeRec": "23-8",
-   "awayColor": "#12173F",
-   "homeColor": "#552583",
-   "time": "21:00",
-   "tv": "NBA TV",
-   "tags": [
-    "Two winning teams",
-    "National TV",
-    "Late game"
-   ],
-   "why": "Pro basketball between two of the West's better teams. The Lakers try to snap their first two-game losing streak of the season against a Memphis team that has won two straight.",
-   "watch": "Luka Doncic is doubtful with a thigh bruise. Starts after the NFL game is well underway, so flip over at halftime."
+   "score": 66,
+   "league": "College football",
+   "away": "Arizona",
+   "awayRec": "",
+   "home": "Duke",
+   "homeRec": "",
+   "awayColor": "#0C234B",
+   "homeColor": "#00539B",
+   "time": "17:00",
+   "tv": "The CW",
+   "tags": ["Holiday Bowl", "Ranked team", "Points expected"],
+   "why": "College football: the Holiday Bowl in San Diego. Ranked Arizona sends quarterback Noah Fifita out in his final game against a Duke team led by running back Nate Sheppard, who has scored in every game.",
+   "watch": "Arizona is favored by 5.5 with a total of 51.5. The Onion sponsors the game, so expect some odd halftime fun.",
+   "neutral": true
   },
   {
    "score": 64,
-   "league": "NFL",
-   "away": "Panthers",
-   "awayRec": "8-6",
-   "home": "Steelers",
-   "homeRec": "8-5-1",
-   "awayColor": "#0072B1",
-   "homeColor": "#101820",
-   "time": "13:00",
-   "tv": "FOX (regional)",
-   "tags": [
-    "Playoff race",
-    "Two winning teams"
-   ],
-   "why": "Pro football between two playoff contenders with winning records, the best of the 1 PM games.",
-   "watch": "Pittsburgh quarterback Mason Rudolph is out with a hamstring injury. Check your local FOX listing."
+   "league": "NBA",
+   "away": "Cavaliers",
+   "awayRec": "",
+   "home": "Celtics",
+   "homeRec": "23-8",
+   "awayColor": "#860038",
+   "homeColor": "#007A33",
+   "time": "20:00",
+   "tv": "NBC/Peacock",
+   "tags": ["12-game win streak", "National TV", "Hot teams"],
+   "why": "Pro basketball. Boston has won 12 straight games and hosts a Cleveland team that has won four in a row.",
+   "watch": "Boston is favored by 10.5, so it may not stay close. Flip over during NFL commercials."
   },
   {
-   "score": 61,
-   "league": "NFL",
-   "away": "Browns",
-   "awayRec": "8-6",
-   "home": "Ravens",
-   "homeRec": "4-9-1",
-   "awayColor": "#311D00",
-   "homeColor": "#241773",
-   "time": "13:00",
-   "tv": "CBS (regional)",
-   "tags": [
-    "Division rivalry",
-    "Playoff push"
-   ],
-   "why": "Pro football. Cleveland is fighting for an AFC playoff spot and visits a division rival that is out of the race but favored at home.",
-   "watch": "Baltimore is favored by 2.5. Check your local CBS listing, since it shares the 1 PM window."
+   "score": 63,
+   "league": "NHL",
+   "away": "Oilers",
+   "awayRec": "",
+   "home": "Capitals",
+   "homeRec": "",
+   "awayColor": "#041E42",
+   "homeColor": "#C8102E",
+   "time": "19:00",
+   "tv": "Local TV",
+   "tags": ["McDavid streak", "Hot teams", "Star power"],
+   "why": "Pro hockey. Edmonton has won 11 of 12, and Connor McDavid leads the NHL with 85 points and has a 16-game point streak, while Washington has won seven of nine.",
+   "watch": "Leon Draisaitl leads the league with 32 goals, so the Oilers' top line is worth the price of admission."
   },
   {
    "score": 58,
-   "league": "NHL",
-   "away": "Avalanche",
-   "awayRec": "22-9-5",
-   "home": "Ducks",
-   "homeRec": "18-18-3",
-   "awayColor": "#6F263D",
-   "homeColor": "#CF4520",
-   "time": "20:00",
-   "tv": "ESPN+",
-   "tags": [
-    "Goal scorers",
-    "High scoring"
-   ],
-   "why": "Pro hockey. Colorado, one of the NHL's best teams, visits Anaheim, where Cutter Gauthier has scored 31 goals in 38 games.",
-   "watch": "Most games for both teams have gone over 6.5 total goals."
+   "league": "NBA",
+   "away": "Timberwolves",
+   "awayRec": "21-12",
+   "home": "Nuggets",
+   "homeRec": "18-12",
+   "awayColor": "#0C2340",
+   "homeColor": "#0E2240",
+   "time": "22:30",
+   "tv": "NBC/Peacock",
+   "tags": ["Western rivals", "Late game"],
+   "why": "Pro basketball between two Western Conference playoff teams. Denver has won four straight, and Nikola Jokic is not on the injury report.",
+   "watch": "Anthony Edwards is out with a knee injury, which takes some shine off. A late tip for night owls."
   },
   {
-   "score": 54,
-   "league": "NFL",
-   "away": "Patriots",
-   "awayRec": "8-6",
-   "home": "Jets",
-   "homeRec": "5-9",
-   "awayColor": "#002244",
-   "homeColor": "#125740",
-   "time": "13:00",
-   "tv": "CBS (regional)",
-   "tags": [
-    "Division rivalry",
-    "Playoff push"
-   ],
-   "why": "Pro football. New England is trying to lock down an AFC playoff spot, but quarterback Drake Maye is out, and the Jets are slight favorites.",
-   "watch": "Plays at the same time as Browns at Ravens; your CBS station will show one of them."
+   "score": 56,
+   "league": "College football",
+   "away": "Army",
+   "awayRec": "7-5",
+   "home": "Virginia Tech",
+   "homeRec": "6-6",
+   "awayColor": "#221F20",
+   "homeColor": "#630031",
+   "time": "14:00",
+   "tv": "ESPN",
+   "tags": ["Military Bowl", "Close line", "Afternoon"],
+   "why": "College football: the Military Bowl in Annapolis. Army comes in off a win over Navy, while Virginia Tech lost its last four games after a 4-0 start.",
+   "watch": "Virginia Tech is favored by only 1.5, so this one could come down to the end.",
+   "neutral": true
   }
  ],
  "skip": [
   {
-   "game": "Thunder at Rockets",
-   "reason": "NBA basketball without the stars: Oklahoma City is sitting Shai Gilgeous-Alexander, Isaiah Hartenstein, Alex Caruso and others, and Houston is a heavy favorite."
+   "game": "Warriors at Suns",
+   "reason": "NBA basketball without Stephen Curry, who hyperextended his right knee and will miss the game."
   },
   {
-   "game": "Timberwolves at Warriors",
-   "reason": "NBA basketball missing too many names: Anthony Edwards and Jimmy Butler are out, and Stephen Curry is day-to-day."
+   "game": "Incarnate Word at Arizona",
+   "reason": "Men's college basketball: a ranked Arizona team against an overmatched opponent. Save your evening for football."
   }
  ],
  "sources": [
-  {
-   "title": "Covers: 49ers vs. Chiefs",
-   "url": "https://www.covers.com/nfl/49ers-vs-chiefs-prediction-picks-odds-dec-27-2026"
-  },
-  {
-   "title": "SI: 49ers vs. Chiefs odds and injuries",
-   "url": "https://www.si.com/betting/49ers-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
-  },
-  {
-   "title": "FOX Sports: Lawrence set to return as Jaguars visit Cowboys",
-   "url": "https://www.foxsports.com/articles/nfl/trevor-lawrence-is-set-to-return-as-jaguars-play-rare-sunday-night-road-game-at-cowboys"
-  },
-  {
-   "title": "SI: Lakers reveal Luka Doncic's status for Grizzlies game",
-   "url": "https://www.si.com/nba/lakers/onsi/lakers-reveal-luka-doncic-injury-status-for-grizzlies-game"
-  },
-  {
-   "title": "SI: Browns vs. Ravens",
-   "url": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
-  },
-  {
-   "title": "Steelers Depot: Steelers vs. Panthers game info and injuries",
-   "url": "https://steelersdepot.com/2026/12/steelers-vs-panthers-2026-week-sixteen-game-time-line-weather-injuries-tv-radio-schedule/"
-  },
-  {
-   "title": "Bleacher Nation: Avalanche vs. Ducks",
-   "url": "https://www.bleachernation.com/picks/2026/12/27/avalanche-vs-ducks-nhl-best-bets-odds-prediction-and-pick-dec-27/"
-  },
-  {
-   "title": "StatChasers: Timberwolves vs. Warriors",
-   "url": "https://statchasers.com/nba/golden-state-warriors-vs-minnesota-timberwolves/2026-12-27/"
-  }
+  {"title": "SI: Giants vs. Lions prediction, odds and injuries", "url": "https://www.si.com/betting/giants-vs-lions-prediction-odds-spread-injuries-trends-for-monday-night-football-in-nfl-week-16-2026"},
+  {"title": "ESPN: Amon-Ra St. Brown hopes to play through broken rib", "url": "https://www.espn.com/nfl/story/_/id/50875230/lions-amon-ra-st-brown-hopes-play-broken-rib-vs-giants"},
+  {"title": "Covers: Duke vs. Arizona Holiday Bowl", "url": "https://www.covers.com/ncaaf/duke-vs-arizona-prediction-picks-odds-dec-28-2026"},
+  {"title": "Bleacher Nation: Celtics vs. Cavaliers", "url": "https://www.bleachernation.com/picks/2026/12/28/celtics-vs-cavaliers-prediction-expert-picks-odds-stats-and-best-bets-monday-december-28-2026/"},
+  {"title": "Field Level Media: Capitals look to slow dangerous Oilers", "url": "https://fieldlevelmedia.com/news/capitals-look-to-slow-dangerous-oilers-in-washington/"},
+  {"title": "StatChasers: Timberwolves vs. Nuggets", "url": "https://statchasers.com/nba/denver-nuggets-vs-minnesota-timberwolves/2026-12-28/"},
+  {"title": "SI: Army vs. Virginia Tech Military Bowl", "url": "https://www.si.com/betting/army-vs-virginia-tech-prediction-odds-and-key-players-for-college-football-military-bowl-2026"},
+  {"title": "Warriors will be without injured Stephen Curry at Suns", "url": "https://www.theticket.com/2026/12/28/warriors-will-be-without-injured-stephen-curry-at-suns/"}
  ]
 }
