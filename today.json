@@ -19,7 +19,8 @@
    "tv": "TNT/truTV/HBO Max",
    "tags": ["Winter Classic", "Outdoor game", "MacKinnon"],
    "why": "Pro hockey, played outdoors: the Winter Classic at Rice-Eccles Stadium, Utah's college football home. Nathan MacKinnon is back in Colorado's lineup with Cale Makar, and Utah answers with Clayton Keller and All-Star skills pick Logan Cooley.",
-   "watch": "Outdoor games are as much about the scene as the score, so tune in early for the ski-resort setting."
+   "watch": "Outdoor games are as much about the scene as the score, so tune in early for the ski-resort setting.",
+   "injury": {"text": "Avalanche starting goalie Mackenzie Blackwood is out (lower body), so Scott Wedgewood starts.", "at": "2026-12-31T15:50:00-05:00"}
   },
   {
    "score": 75,
@@ -50,7 +51,8 @@
    "tv": "Prime Video",
    "tags": ["Thursday night", "Playoff clinch", "Rivalry"],
    "why": "Pro football on Thursday night. A Cincinnati win clinches at least a playoff spot, and Joe Burrow threw four touchdowns in the first meeting with this AFC North rival.",
-   "watch": "Baltimore is eliminated and Lamar Jackson is out, with Jacoby Brissett at quarterback, so the Bengals are 7-point favorites."
+   "watch": "Baltimore is eliminated and Lamar Jackson is out, with Jacoby Brissett at quarterback, so the Bengals are 7-point favorites.",
+   "injury": {"text": "Ravens safety Kyle Hamilton (groin) and cornerback Marlon Humphrey (stinger) ruled out.", "at": "2026-12-31T15:50:00-05:00"}
   },
   {
    "score": 64,
@@ -113,6 +115,7 @@
    "tags": ["Texas Bowl", "Close line"],
    "why": "College football: the Texas Bowl in Houston. Missouri is a 3-point favorite in what looks like a low-scoring, physical game.",
    "watch": "Good to have on during the Winter Classic intermissions.",
+   "injury": {"text": "Both starting quarterbacks are out: Missouri's Austin Simmons opted out for the NFL draft and Baylor's DJ Lagway entered the transfer portal.", "at": "2026-12-31T15:50:00-05:00"},
    "neutral": true
   }
  ],
