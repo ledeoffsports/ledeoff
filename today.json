@@ -20,7 +20,8 @@
    "tags": ["Rose Bowl", "Playoff quarterfinal", "Closest line"],
    "why": "College football: a playoff quarterfinal in the Rose Bowl. ACC champion Wake Forest, playing after its head coach left, faces Arch Manning and a Texas defense that allows 17 points a game, with the winner two wins from a title.",
    "watch": "Texas is favored by only 3.5, and 2 to 3 inches of rain are forecast in Pasadena, so expect a muddy, run-heavy game. Kickoff is about 8:10.",
-   "neutral": true
+   "neutral": true,
+   "injury": {"text": "Texas starting left tackle Trevor Goosby and running back Hollywood Smothers are ruled out.", "at": "2027-01-01T15:43:38-05:00"}
   },
   {
    "score": 78,
@@ -67,7 +68,8 @@
    "tv": "NBA TV",
    "tags": ["Top of the West", "Win streak", "Flagg watch"],
    "why": "Pro basketball. Dallas has won five straight and Houston has lost three in a row, with the teams tied 3-3 in their season series.",
-   "watch": "Cooper Flagg is day-to-day with a right arm injury and Kyrie Irving is out, and Kevin Durant is listed day-to-day for rest, so check lineups before tipoff."
+   "watch": "Cooper Flagg is day-to-day with a right arm injury and Kyrie Irving is out, and Kevin Durant is listed day-to-day for rest, so check lineups before tipoff.",
+   "injury": {"text": "Cooper Flagg is now listed doubtful (right arm).", "at": "2027-01-01T15:43:38-05:00"}
   },
   {
    "score": 48,
