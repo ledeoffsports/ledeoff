@@ -1,10 +1,10 @@
 {
- "date": "2027-01-01",
- "dateLabel": "Friday, January 1",
+ "date": "2027-01-02",
+ "dateLabel": "Saturday, January 2",
  "etOffset": "-05:00",
- "updated": "2027-01-01T05:45:42-05:00",
- "headline": "College football playoff tripleheader: Texas and Wake Forest in a rainy Rose Bowl tops New Year's Day",
- "summary": "New Year's Day belongs to college football, with three playoff quarterfinals back to back. The Rose Bowl between Texas and Wake Forest has the closest line and a soggy forecast, while Notre Dame faces Iowa at noon and No. 1 Georgia plays BYU in Atlanta. In NBA basketball, the streaking Mavericks visit the Rockets late.",
+ "updated": "2027-01-02T05:46:05-05:00",
+ "headline": "Rained-out Rose Bowl moves to Saturday: Texas and Wake Forest play a college football playoff quarterfinal",
+ "summary": "The college football playoff quarterfinal between Texas and Wake Forest was pushed to this afternoon after heavy rain in Pasadena, and the winner takes the last semifinal spot. In men's college basketball, unbeaten No. 2 Texas hosts No. 8 Florida and unbeaten Vanderbilt visits Tennessee. Two NFL football games with playoff stakes round out the day.",
  "games": [
   {
    "score": 86,
@@ -15,91 +15,179 @@
    "homeRec": "12-1",
    "awayColor": "#BF5700",
    "homeColor": "#000000",
-   "time": "20:00",
-   "tv": "ESPN",
-   "tags": ["Rose Bowl", "Playoff quarterfinal", "Closest line"],
-   "why": "College football: a playoff quarterfinal in the Rose Bowl. ACC champion Wake Forest, playing after its head coach left, faces Arch Manning and a Texas defense that allows 17 points a game, with the winner two wins from a title.",
-   "watch": "Texas is favored by only 3.5, and 2 to 3 inches of rain are forecast in Pasadena, so expect a muddy, run-heavy game. Kickoff is about 8:10.",
-   "neutral": true,
-   "injury": {"text": "Texas starting left tackle Trevor Goosby and running back Hollywood Smothers are ruled out.", "at": "2027-01-01T15:43:38-05:00"}
-  },
-  {
-   "score": 78,
-   "league": "College football",
-   "away": "Iowa",
-   "awayRec": "11-2",
-   "home": "Notre Dame",
-   "homeRec": "11-1",
-   "awayColor": "#000000",
-   "homeColor": "#0C2340",
-   "time": "12:00",
-   "tv": "TNT/truTV/HBO Max",
-   "tags": ["Cotton Bowl", "Playoff quarterfinal", "Rust vs. momentum"],
-   "why": "College football: a playoff quarterfinal in the Cotton Bowl. Notre Dame quarterback CJ Carr, the Golden Arm Award winner, returns from a 34-day layoff against an Iowa team that just upset Tennessee 25-24.",
-   "watch": "Notre Dame is favored by about 10, but top seeds coming off a bye are 1-7 in these games.",
+   "time": "16:00",
+   "tv": "ABC",
+   "tags": [
+    "Rose Bowl",
+    "Playoff quarterfinal",
+    "Moved by rain"
+   ],
+   "why": "College football: a playoff quarterfinal in the Rose Bowl, postponed a day by flooding rain. The winner claims the last spot in the semifinals, and Texas was favored by only about 3.5 points.",
+   "watch": "New time and new channel: it is now a 4:00 PM ET kickoff on ABC, not ESPN at night. Texas is without left tackle Trevor Goosby and running back Hollywood Smothers.",
    "neutral": true
   },
   {
    "score": 76,
-   "league": "College football",
-   "away": "BYU",
-   "awayRec": "11-2",
-   "home": "Georgia",
-   "homeRec": "12-1",
-   "awayColor": "#002E5D",
-   "homeColor": "#BA0C2F",
-   "time": "16:00",
-   "tv": "ABC/ESPN",
-   "tags": ["Peach Bowl", "No. 1 seed", "Playoff quarterfinal"],
-   "why": "College football: a playoff quarterfinal in the Peach Bowl. Top-seeded Georgia plays in Atlanta against a BYU team that knocked out defending champion Indiana, led by dual-threat quarterback Bear Bachmeier.",
-   "watch": "Georgia is favored by 17.5, the biggest line of the day, so this is the one to watch for an upset or switch away from if it gets lopsided.",
-   "neutral": true
-  },
-  {
-   "score": 61,
-   "league": "NBA",
-   "away": "Mavericks",
-   "awayRec": "20-11",
-   "home": "Rockets",
-   "homeRec": "22-11",
-   "awayColor": "#00538C",
-   "homeColor": "#CE1141",
-   "time": "20:30",
-   "tv": "NBA TV",
-   "tags": ["Top of the West", "Win streak", "Flagg watch"],
-   "why": "Pro basketball. Dallas has won five straight and Houston has lost three in a row, with the teams tied 3-3 in their season series.",
-   "watch": "Cooper Flagg is day-to-day with a right arm injury and Kyrie Irving is out, and Kevin Durant is listed day-to-day for rest, so check lineups before tipoff.",
-   "injury": {"text": "Cooper Flagg is now listed doubtful (right arm).", "at": "2027-01-01T15:43:38-05:00"}
-  },
-  {
-   "score": 48,
-   "league": "NHL",
-   "away": "Wild",
-   "awayRec": "25-9-7",
-   "home": "Penguins",
-   "homeRec": "15-22-3",
-   "awayColor": "#154734",
-   "homeColor": "#000000",
+   "league": "College hoops",
+   "away": "Florida",
+   "awayRec": "12-2",
+   "home": "Texas",
+   "homeRec": "14-0",
+   "awayColor": "#0021A5",
+   "homeColor": "#BF5700",
    "time": "18:00",
-   "tv": "NHL Network",
-   "tags": ["Kaprizov", "National TV", "Bowl break"],
-   "why": "Pro hockey. Minnesota is one of the NHL's best teams and Kirill Kaprizov is expected to play, while Pittsburgh has lost four straight.",
-   "watch": "A lopsided matchup on paper, best as something to flip to between the Peach Bowl and the Rose Bowl."
+   "tv": "ESPN2",
+   "tags": [
+    "No. 8 at No. 2",
+    "Unbeaten",
+    "SEC opener"
+   ],
+   "why": "Men's college basketball. Texas is 14-0 and unbeaten before conference play for only the third time since World War II, and Florida won the last meeting in Austin.",
+   "watch": "Texas is favored by only 1.5 to 2.5 points. Moved to ESPN2 because of the Rose Bowl, and it tips off about when the football game ends."
+  },
+  {
+   "score": 70,
+   "league": "College hoops",
+   "away": "Vanderbilt",
+   "awayRec": "14-0",
+   "home": "Tennessee",
+   "homeRec": "11-4",
+   "awayColor": "#000000",
+   "homeColor": "#FF8200",
+   "time": "20:00",
+   "tv": "ESPN",
+   "tags": [
+    "In-state rivalry",
+    "Unbeaten",
+    "SEC opener"
+   ],
+   "why": "Men's college basketball. Vanderbilt brings a perfect 14-0 record and a strong backcourt into a rivalry game at Tennessee, which has one of the best defenses in the country.",
+   "watch": "Vanderbilt is only a 3-point favorite on the road."
+  },
+  {
+   "score": 67,
+   "league": "NFL",
+   "away": "Commanders",
+   "awayRec": "7-7-1",
+   "home": "Jaguars",
+   "homeRec": "11-4",
+   "awayColor": "#5A1414",
+   "homeColor": "#006778",
+   "time": "16:30",
+   "tv": "NBC",
+   "tags": [
+    "Playoff stakes",
+    "Must-win",
+    "Saturday NFL"
+   ],
+   "why": "Pro football on Saturday afternoon. Washington needs a win to stay alive in the NFC East race, and AFC South champion Jacksonville is chasing the No. 2 seed.",
+   "watch": "Jacksonville is favored by 6.5 and has won nine straight home games by at least 17 points. It overlaps the Rose Bowl, so keep a remote handy."
+  },
+  {
+   "score": 64,
+   "league": "NFL",
+   "away": "Chiefs",
+   "awayRec": "10-5",
+   "home": "Chargers",
+   "homeRec": "3-12",
+   "awayColor": "#E31837",
+   "homeColor": "#0080C6",
+   "time": "20:00",
+   "tv": "Peacock",
+   "tags": [
+    "Clinch night",
+    "Prime time",
+    "Streaming only"
+   ],
+   "why": "Pro football in prime time. A Kansas City win clinches a playoff spot, while a loss hands the AFC West to Denver.",
+   "watch": "Streaming only on Peacock. Kansas City is favored by about 7.5, but its offense has scored 20 or fewer in five straight games."
+  },
+  {
+   "score": 60,
+   "league": "College hoops",
+   "away": "Michigan State",
+   "awayRec": "",
+   "home": "Nebraska",
+   "homeRec": "",
+   "awayColor": "#18453B",
+   "homeColor": "#E41C38",
+   "time": "15:45",
+   "tv": "CBS",
+   "tags": [
+    "No. 5 at No. 20",
+    "Big Ten",
+    "Sharpshooters"
+   ],
+   "why": "Men's college basketball. No. 5 Michigan State, the Big Ten's best shooting team, visits No. 20 Nebraska, which leads the league in 3-pointers per game.",
+   "watch": "Nebraska is favored by 3.5 at home. The start time may slip if the earlier CBS game runs long."
+  },
+  {
+   "score": 58,
+   "league": "College football",
+   "away": "Oklahoma",
+   "awayRec": "",
+   "home": "Wisconsin",
+   "homeRec": "",
+   "awayColor": "#841617",
+   "homeColor": "#C5050C",
+   "time": "12:00",
+   "tv": "ABC",
+   "tags": [
+    "Citrus Bowl",
+    "Ranked vs. ranked",
+    "Close line"
+   ],
+   "why": "College football: the Citrus Bowl, the only non-playoff bowl today between two ranked teams. Oklahoma is 4-0 with Jason Witten calling plays, and Wisconsin has the Big Ten's stingiest yardage defense.",
+   "watch": "Oklahoma is favored by 3, but opt-outs may thin its roster.",
+   "neutral": true
   }
  ],
  "skip": [
-  {"game": "Spurs at Wizards", "reason": "NBA basketball: San Antonio is given about an 81% chance to win, and it airs opposite the end of the Peach Bowl."},
-  {"game": "76ers at Bucks", "reason": "NBA basketball: Philadelphia is a 10.5-point favorite and the game is only on local TV."},
-  {"game": "Celtics at Jazz", "reason": "NBA basketball: Boston is favored by 6.5 in a late game on local TV that overlaps the Rose Bowl."}
+  {
+   "game": "Illinois at Wisconsin",
+   "reason": "Men's college basketball: top-ranked Illinois is projected to win by about 17, and it airs opposite Vanderbilt at Tennessee."
+  },
+  {
+   "game": "Iowa State vs. LSU (Liberty Bowl)",
+   "reason": "College football: a 6-6 team against a 7-5 team, with LSU's starting quarterback's status in doubt amid transfer talk."
+  },
+  {
+   "game": "Knicks at Nuggets",
+   "reason": "NBA basketball: injuries have thinned both rosters, and it overlaps the Rose Bowl."
+  }
  ],
  "sources": [
-  {"title": "CBS Sports: College Football Playoff quarterfinal schedule", "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/"},
-  {"title": "FOX Sports: CFP quarterfinal odds and lines", "url": "https://www.foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games"},
-  {"title": "SI: Rose Bowl weather and flood watch update", "url": "https://www.si.com/fannation/college/cfb-hq/news/has-rose-bowl-been-postponed-latest-texas-wake-forest-game-flood-watch"},
-  {"title": "Hoosier Enquirer: Notre Dame vs. Iowa Cotton Bowl preview", "url": "https://www.hoosierenquirer.com/post/rested-reloaded-and-ready-notre-dame-favored-by-10-over-iowa-in-cotton-bowl-showdown"},
-  {"title": "Beehive Athletes: BYU vs. Georgia Peach Bowl preview", "url": "https://www.beehiveathletes.com/stories/byu-vs-georgia-peach-bowl-preview-2027"},
-  {"title": "Hoops Nightly: Mavericks at Rockets", "url": "https://hoopsnightly.com/games/2027-01-01-dal-at-hou"},
-  {"title": "NHL.com: Wild at Penguins preview", "url": "https://www.nhl.com/news/minnesota-wild-pittsburgh-penguins-game-preview-january-1-2027"},
-  {"title": "FanDuel Research: NBA odds for January 1", "url": "https://www.fanduel.com/research/nba-predictions-odds-1-1-2027"}
+  {
+   "title": "CBS Sports: Rose Bowl postponed to January 2",
+   "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-postponed-rainfall-texas-wake-forest-college-football-playoff/"
+  },
+  {
+   "title": "ESPN Press Room: Rose Bowl shifts to Saturday, schedule changes",
+   "url": "https://espnpressroom.com/press-release/espns-presentation-of-the-cfp-quarterfinal-at-the-rose-bowl-game-shifts-to-saturday-jan-2/"
+  },
+  {
+   "title": "CBS Sports: College basketball picks for Florida vs. Texas and top 25 games",
+   "url": "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-florida-texas-top-25-games/"
+  },
+  {
+   "title": "Orangebloods: Texas basketball vs. No. 8 Florida preview",
+   "url": "https://www.orangebloods.com/2027/01/01/texas-basketball-vs-8-florida-preview/"
+  },
+  {
+   "title": "VSiN: Vanderbilt vs. Tennessee prediction",
+   "url": "https://vsin.com/college-basketball/vanderbilt-vs-tennessee-basketball-prediction-saturday-january-2-2027/"
+  },
+  {
+   "title": "Yahoo Sports: Jaguars host Commanders with playoff implications",
+   "url": "https://sports.yahoo.com/nfl/articles/jaguars-host-commanders-playoff-implications-105443135.html"
+  },
+  {
+   "title": "TheSpread: Chiefs vs. Chargers odds and preview",
+   "url": "https://www.thespread.com/nfl-articles/chiefs-vs-chargers-odds-preview-january-2-2027/"
+  },
+  {
+   "title": "CBS Sports: Oklahoma vs. Wisconsin Citrus Bowl preview",
+   "url": "https://www.cbssports.com/college-football/news/oklahoma-wisconsin-prediction-pick-odds-spread-where-to-watch-live-citrus-bowl/"
+  }
  ]
 }
